@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#bcd2e5">
-<title>刀剣乱舞ぱずぎり材料规划工具</title>
+<title>ぱずぎり养成规划工具</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%238fa6e0' fill-opacity='.85'%3E%3Cellipse cx='12' cy='6.2' rx='4.2' ry='5'/%3E%3Cellipse cx='12' cy='17.8' rx='4.2' ry='5' fill='%23efb3c6'/%3E%3Cellipse cx='6.2' cy='12' rx='5' ry='4.2' fill='%23bba9e6'/%3E%3Cellipse cx='17.8' cy='12' rx='5' ry='4.2'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='2' fill='%23f4d98a'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fontsapi.zeoseven.com/243/main/result.css">
 <noscript><link rel="stylesheet" href="https://fontsapi.zeoseven.com/243/main/result.css" /></noscript>
@@ -34,7 +34,7 @@
   <div class="hd-inner">
     <div class="hd-title">
       <div class="hd-h1row">
-        <h1>刀消材料规划工具v2.3.0</h1>
+        <h1>刀消养成规划工具v2.3.0</h1>
         <button class="tod-btn" id="todBtn" type="button" aria-label="切换昼夜色调"></button>
       </div>
       <div class="en">TOUKEN-PUZZLE MATERIAL PLANNER</div>
@@ -3009,6 +3009,16 @@ document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeAllSu
    ================================================================ */
 var CHANGELOG_DATA = [
   {
+    ver: "突破数据更新",
+    date: "2026-12-02",
+    items: {
+      "": [
+        "加州清光（彩·雪化粧に紅椿）、山姥切长义（战装束）、京极正宗（战装束）、骨喰藤四郎（彩·记忆中的浪涛）、蜂须贺虎彻（普·龙宫之宴）。",
+        "京极正宗（战装束）的突破材料数据仅为10->20。"
+      ]
+    }
+  },
+  {
     ver: "大优化与数据更新",
     date: "2026-11-17",
     items: {
@@ -3019,7 +3029,7 @@ var CHANGELOG_DATA = [
       ],
       "新增": [
         "同一把刀可以同时规划多个形态，每个形态是独立的一条计划，已规划的形态会有标记。",
-        "计算缺口后，再改计划、勾选或背包，结果会自动更新，不用重新点计算。",
+        "计算缺口后，再改计划、勾选或背包，结果自动更新。",
         "结果可切换三种看法：材料缺口（点「谁需要」看哪几把刀要）、按刀剑（可看直接材料或基础材料）、合成清单；复制按钮会按当前看法复制成文字。",
         "材料总览可切换统计口径：按材料种类，或按基础材料总数。",
         "背包新增搜索（中文 / 日文 / 拼音首字母）、只看已有库存、＋ / － 加减。选刀和选材料的下拉也支持拼音，选刀可按刀种筛选，并能用方向键加回车选择。",
@@ -3030,7 +3040,6 @@ var CHANGELOG_DATA = [
       ],
       "优化": [
         "当前等级上限和目标改为下拉选择，靠近屏幕底部时向上弹出。",
-        "进度条变细，换成更清爽的新样式；形态卡片更紧凑。",
         "今日运势「换一换」条数固定，不再忽多忽少；「今日本丸事件」可点空白处收起。",
         "适配手机底部横条和浏览器地址栏高度；本机数据读取更稳，数据损坏不会再导致整页打不开。"
       ]

@@ -1,14 +1,14 @@
 /*
  * 刀剑乱舞材料规划工具 —— 公共游戏数据（由 convert-pazugiri.js 自动生成）
- * 来源：刀剣乱舞ぱずぎり统计ver0.2-20261116.xlsx · 生成时间：2026-11-16
+ * 来源：刀剣乱舞ぱずぎり统计ver0.2-20261202.xlsx · 生成时间：2026-12-02
  * 材料显示规则：中日文一致只显示一个（水）；不一致显示 日文|中文（丸太|木材）
  * 小判是游戏货币：不进材料缺口，单独记录在 coinCosts / 材料.coin
  */
 
 window.GAME_DATA = {
   "version": "0.2.9.30",
-  "generatedAt": "2026-11-16",
-  "source": "刀剣乱舞ぱずぎり统计ver0.2-20261116.xlsx",
+  "generatedAt": "2026-12-02",
+  "source": "刀剣乱舞ぱずぎり统计ver0.2-20261202.xlsx",
   "characters": [
     "太郎太刀",
     "次郎太刀",
@@ -38,6 +38,7 @@ window.GAME_DATA = {
     "同田贯正国",
     "蜂须贺虎彻",
     "鸣狐",
+    "山姥切长义",
     "笑面青江",
     "鲶尾藤四郎",
     "骨喰藤四郎",
@@ -52,6 +53,7 @@ window.GAME_DATA = {
     "秋田藤四郎",
     "五虎退",
     "药研藤四郎",
+    "京极正宗",
     "御手杵",
     "蜻蛉切",
     "岩融"
@@ -85,6 +87,7 @@ window.GAME_DATA = {
     "同田贯正国": "打刀",
     "蜂须贺虎彻": "打刀",
     "鸣狐": "打刀",
+    "山姥切长义": "打刀",
     "笑面青江": "胁差",
     "鲶尾藤四郎": "胁差",
     "骨喰藤四郎": "胁差",
@@ -99,6 +102,7 @@ window.GAME_DATA = {
     "秋田藤四郎": "短刀",
     "五虎退": "短刀",
     "药研藤四郎": "短刀",
+    "京极正宗": "短刀",
     "御手杵": "枪",
     "蜻蛉切": "枪",
     "岩融": "薙刀"
@@ -1271,6 +1275,45 @@ window.GAME_DATA = {
       }
     },
     {
+      "sword": "加州清光",
+      "rarity": "彩",
+      "form": "雪化粧に紅椿",
+      "fromStage": 10,
+      "toStage": 20,
+      "needs": {
+        "桃子": 1,
+        "水": 1
+      }
+    },
+    {
+      "sword": "加州清光",
+      "rarity": "彩",
+      "form": "雪化粧に紅椿",
+      "fromStage": 20,
+      "toStage": 30,
+      "needs": {
+        "花蜜": 2,
+        "木材": 2,
+        "叶子": 4,
+        "麦": 6
+      }
+    },
+    {
+      "sword": "加州清光",
+      "rarity": "彩",
+      "form": "雪化粧に紅椿",
+      "fromStage": 30,
+      "toStage": 35,
+      "needs": {
+        "蓝色颜料": 1,
+        "茶碗": 4,
+        "花札": 2,
+        "天妇罗": 2,
+        "锄头": 2,
+        "打刀的心得": 1
+      }
+    },
+    {
       "sword": "大和守安定",
       "rarity": "普",
       "fromStage": 10,
@@ -1598,6 +1641,45 @@ window.GAME_DATA = {
       }
     },
     {
+      "sword": "蜂须贺虎彻",
+      "rarity": "普",
+      "form": "龙宫之宴",
+      "fromStage": 10,
+      "toStage": 20,
+      "needs": {
+        "大豆": 2,
+        "叶子": 2
+      }
+    },
+    {
+      "sword": "蜂须贺虎彻",
+      "rarity": "普",
+      "form": "龙宫之宴",
+      "fromStage": 20,
+      "toStage": 30,
+      "needs": {
+        "臼与杵": 2,
+        "蓬松的毛": 2,
+        "水": 2,
+        "花": 4
+      }
+    },
+    {
+      "sword": "蜂须贺虎彻",
+      "rarity": "普",
+      "form": "龙宫之宴",
+      "fromStage": 30,
+      "toStage": 35,
+      "needs": {
+        "黄色颜料": 1,
+        "书写道具": 2,
+        "围棋": 2,
+        "双色牡丹饼": 2,
+        "算盘": 2,
+        "打刀的心得": 1
+      }
+    },
+    {
       "sword": "鸣狐",
       "rarity": "普",
       "fromStage": 10,
@@ -1630,6 +1712,42 @@ window.GAME_DATA = {
         "花札": 2,
         "味增汤": 2,
         "锄头": 2,
+        "打刀的心得": 1
+      }
+    },
+    {
+      "sword": "山姥切长义",
+      "rarity": "普",
+      "fromStage": 10,
+      "toStage": 20,
+      "needs": {
+        "大豆": 2,
+        "木材": 2
+      }
+    },
+    {
+      "sword": "山姥切长义",
+      "rarity": "普",
+      "fromStage": 20,
+      "toStage": 30,
+      "needs": {
+        "臼与杵": 2,
+        "花": 2,
+        "蓬松的毛": 2,
+        "打火石": 2
+      }
+    },
+    {
+      "sword": "山姥切长义",
+      "rarity": "普",
+      "fromStage": 30,
+      "toStage": 35,
+      "needs": {
+        "黄色颜料": 1,
+        "书写道具": 2,
+        "围棋": 2,
+        "天妇罗": 2,
+        "算盘": 2,
         "打刀的心得": 1
       }
     },
@@ -1738,6 +1856,45 @@ window.GAME_DATA = {
         "围棋": 2,
         "味增汤": 2,
         "锄头": 2,
+        "胁差的心得": 1
+      }
+    },
+    {
+      "sword": "骨喰藤四郎",
+      "rarity": "彩",
+      "form": "记忆中的浪涛",
+      "fromStage": 10,
+      "toStage": 20,
+      "needs": {
+        "桃子": 1,
+        "大豆": 1
+      }
+    },
+    {
+      "sword": "骨喰藤四郎",
+      "rarity": "彩",
+      "form": "记忆中的浪涛",
+      "fromStage": 20,
+      "toStage": 30,
+      "needs": {
+        "纸": 2,
+        "水": 4,
+        "蓬松的毛": 4,
+        "花": 2
+      }
+    },
+    {
+      "sword": "骨喰藤四郎",
+      "rarity": "彩",
+      "form": "记忆中的浪涛",
+      "fromStage": 30,
+      "toStage": 35,
+      "needs": {
+        "蓝色颜料": 1,
+        "茶碗": 2,
+        "围棋": 2,
+        "面包": 2,
+        "算盘": 2,
         "胁差的心得": 1
       }
     },
@@ -1960,7 +2117,7 @@ window.GAME_DATA = {
     {
       "sword": "今剑",
       "rarity": "彩",
-      "form": "六寸五分の小天狗",
+      "form": "六寸五分的小天狗",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1971,7 +2128,7 @@ window.GAME_DATA = {
     {
       "sword": "今剑",
       "rarity": "彩",
-      "form": "六寸五分の小天狗",
+      "form": "六寸五分的小天狗",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1984,7 +2141,7 @@ window.GAME_DATA = {
     {
       "sword": "今剑",
       "rarity": "彩",
-      "form": "六寸五分の小天狗",
+      "form": "六寸五分的小天狗",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -2250,6 +2407,30 @@ window.GAME_DATA = {
         "算盘": 2,
         "短刀的心得": 2
       }
+    },
+    {
+      "sword": "京极正宗",
+      "rarity": "普",
+      "fromStage": 10,
+      "toStage": 20,
+      "needs": {
+        "水": 2,
+        "木材": 2
+      }
+    },
+    {
+      "sword": "京极正宗",
+      "rarity": "普",
+      "fromStage": 20,
+      "toStage": 30,
+      "needs": {}
+    },
+    {
+      "sword": "京极正宗",
+      "rarity": "普",
+      "fromStage": 30,
+      "toStage": 35,
+      "needs": {}
     },
     {
       "sword": "御手杵",
@@ -3124,5 +3305,116 @@ window.GAME_DATA = {
         "蜡烛"
       ]
     }
-  ]
+  ],
+  "pinyin": {
+    "太郎太刀": "tltd tailangtaidao",
+    "次郎太刀": "cltd cilangtaidao",
+    "石切丸": "sqw shiqiewan",
+    "萤丸": "yw yingwan",
+    "三日月宗近": "sryzj sanriyuezongjin",
+    "小狐丸": "xhw xiaohuwan",
+    "一期一振": "yqyz yiqiyizhen",
+    "烛台切光忠": "ztqgz zhutaiqieguangzhong",
+    "大包平": "dbp dabaoping",
+    "莺丸": "yw yingwan",
+    "鹤丸国永": "hwgy hewanguoyong",
+    "狮子王": "szw shiziwang",
+    "江雪左文字": "jxzwz jiangxuezuowenzi",
+    "笹贯": "zg zhuguan tg tiguan",
+    "山伏国广": "sfgg shanfuguoguang",
+    "歌仙兼定": "gxjd gexianjianding",
+    "宗三左文字": "zszwz zongsanzuowenzi",
+    "压切长谷部": "yqcgb yaqiechanggubu",
+    "加州清光": "jzqg jiazhouqingguang",
+    "大和守安定": "dhsad daheshouanding",
+    "和泉守兼定": "hqsjd hequanshoujianding",
+    "陆奥守吉行": "lasjx luaoshoujixing",
+    "丰前江": "fqj fengqianjiang",
+    "山姥切国广": "slqgg shanlaoqieguoguang smqgg shanmuqieguoguang",
+    "大俱利伽罗": "djljl dajulijialuo",
+    "同田贯正国": "ttgzg tongtianguanzhengguo",
+    "蜂须贺虎彻": "fxhhc fengxuhehuche",
+    "鸣狐": "mh minghu",
+    "山姥切长义": "slqcy shanlaoqiechangyi",
+    "笑面青江": "xmqj xiaomianqingjiang",
+    "鲶尾藤四郎": "nwtsl nianweitengsilang",
+    "骨喰藤四郎": "gctsl gucantengsilang",
+    "堀川国广": "kcgg kuchuanguoguang",
+    "乱藤四郎": "ltsl luantengsilang",
+    "小夜左文字": "xyzwz xiaoyezuowenzi",
+    "爱染国俊": "argj airanguojun",
+    "今剑": "jj jinjian",
+    "平野藤四郎": "pytsl pingyetengsilang",
+    "厚藤四郎": "htsl houtengsilang",
+    "前田藤四郎": "qttsl qiantiantengsilang",
+    "秋田藤四郎": "qttsl qiutiantengsilang",
+    "五虎退": "wht wuhutui",
+    "药研藤四郎": "yytsl yaoyantengsilang",
+    "京极正宗": "jjzz jingjizhengzong",
+    "御手杵": "ysc yushouchu",
+    "蜻蛉切": "qlq qinglingqie",
+    "岩融": "yr yanrong",
+    "粘土": "nt niantu",
+    "打火石": "dhs dahuoshi",
+    "木材": "mc mucai",
+    "兽牙": "sy shouya",
+    "铁": "t tie",
+    "鳞片": "lp linpian",
+    "大米": "dm dami",
+    "盐": "y yan",
+    "大豆": "dd dadou",
+    "树枝": "sz shuzhi",
+    "御影石": "yys yuyingshi",
+    "花": "h hua",
+    "水": "s shui",
+    "蓬松的毛": "psdm pengsongdemao",
+    "珊瑚": "sh shanhu",
+    "叶子": "yz yezi",
+    "桃子": "tz taozi",
+    "鬼的角": "gdj guidejiao",
+    "蚌": "b bang",
+    "手旗": "sq shouqi",
+    "虎皮": "hp hupi",
+    "骰子": "tz touzi",
+    "蟹钳": "xq xieqian",
+    "海带": "hd haidai",
+    "麦": "m mai",
+    "油": "y you",
+    "螺丝": "ls luosi",
+    "蜡烛": "lz lazhu",
+    "带骨肉": "dgr daigurou",
+    "鱼": "y yu",
+    "蛋": "d dan",
+    "发绳": "fs fasheng",
+    "羽衣": "yy yuyi",
+    "茶碗": "cw chawan",
+    "围棋": "wq weiqi",
+    "双色牡丹饼": "ssmdb shuangsemudanbing",
+    "算盘": "sp suanpan",
+    "太刀的心得": "tddxd taidaodexinde",
+    "花札": "hz huazha",
+    "团子": "tz tuanzi",
+    "锄头": "ct chutou",
+    "打刀的心得": "dddxd dadaodexinde",
+    "碗": "w wan",
+    "花蜜": "hm huami",
+    "锤子": "cz chuizi",
+    "纸": "z zhi",
+    "笔": "b bi",
+    "大太刀的心得": "dtddxd dataidaodexinde",
+    "臼与杵": "jyc jiuyuchu",
+    "书写道具": "sxdj shuxiedaoju",
+    "薙刀的心得": "tddxd tidaodexinde",
+    "天妇罗": "tfl tianfuluo",
+    "枪的心得": "qdxd qiangdexinde",
+    "双六": "sl shuangliu",
+    "味增汤": "wzt weizengtang",
+    "短刀的心得": "dddxd duandaodexinde",
+    "味增": "wz weizeng",
+    "胁差的心得": "xcdxd xiechadexinde",
+    "面包": "mb mianbao",
+    "黄色颜料": "hsyl huangseyanliao",
+    "红色颜料": "hsyl hongseyanliao",
+    "蓝色颜料": "lsyl lanseyanliao"
+  }
 };
