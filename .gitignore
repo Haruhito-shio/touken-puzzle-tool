@@ -2,3 +2,8 @@
 data tool/backup/
 *.bak
 node_modules/
+
+# 不上传的内容：源表格、转换工具、维护手册
+excel/
+data tool/
+维护手册.md
