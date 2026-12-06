@@ -230,6 +230,38 @@
 .syn-base .tip::before{
   top: 9px;                     /* 星星跟着垂直居中（原 12px） */
 }
+/* 突破页「已用掉库存合成物」：灰色小备注，默认收起 */
+.mini-note{
+  margin: 10px 0 2px;
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  opacity: .82;
+}
+.mini-note > summary{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink-soft);
+}
+.mini-note > summary::-webkit-details-marker{ display: none; }
+.mini-note > summary::before{
+  content: "";
+  width: 5px;
+  height: 5px;
+  margin-left: 2px;
+  border-right: 1.3px solid currentColor;
+  border-bottom: 1.3px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform .2s var(--ease-out);
+}
+.mini-note[open] > summary::before{ transform: rotate(45deg); }
+.mini-note-b{
+  padding: 3px 0 0 13px;
+  color: var(--ink-soft);
+}
 
 .row{
   display: flex;
@@ -2710,28 +2742,29 @@ body{ min-height: 100vh; min-height: 100dvh; }
 }
 
 .f-close-hint{ margin-top: 8px; font-size: 11px; color: var(--ink-soft); opacity: .75; text-align: right; }
-/* 合成页小判：去掉虚线框，压成一条淡底横条 */
+/* 合成页小判：去掉虚线框，左对齐成一枚贴着文字的小标签 */
 .syn-base .tip{
   border: none;
   border-radius: 0;
-  padding: 3px 0 4px;
-  margin: 10px 0 0;
-  text-align: center;
-  font-size: 12px;
-  line-height: 1.7;
+  display: inline-block;
+  padding: 2px 18px 3px 0;
+  margin: 9px 0 0;
+  text-align: left;
+  font-size: 11px;
+  line-height: 1.65;
   letter-spacing: .03em;
   color: #6f5564;
   background: linear-gradient(90deg,
     rgba(255,255,255,0) 0%,
-    rgba(255,255,255,.62) 18%,
-    rgba(255,255,255,.62) 82%,
+    rgba(255,255,255,.66) 5%,
+    rgba(255,255,255,.52) 55%,
     rgba(255,255,255,0) 100%);
 }
 .syn-base .tip::before{ display: none; }
 .syn-base .tip .fx-ic{
-  width: 1em;
-  height: 1em;
-  vertical-align: -.12em;
+  width: .95em;
+  height: .95em;
+  vertical-align: -.1em;
   margin-right: 4px;
   color: #8a5f74;
 }

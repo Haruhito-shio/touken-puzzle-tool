@@ -101,7 +101,7 @@
       <ul><li>缺口面板下方点「查看缺口来源」，自动跳到材料来源页并带上缺口材料；也可以自己搜材料手动选。选好材料后下面会直接列出关卡，覆盖的材料越多越靠前；选了好几种材料时，可以点「推荐路线」看怎么少跑几关。关卡上的 x/n 只表示“覆盖几种材料”，不代表掉率。</li></ul>
       <h3>4. 需求 / 已有 / 缺口怎么理解？</h3>
       <ul>
-      <li><b>统计口径</b>：材料需求总览顶部可以切换。「按材料种类」数的是几种材料（需求材料 / 已备齐 / 仍缺）；「按基础材料总数」把各材料的个数加起来（总需求 / 已有 / 缺口）。选中的一种显示在大方块里，另一种放在下面的「附加统计」。</li>
+      <li><b>统计口径</b>：材料需求总览顶部可以切换。「按材料种类」数的是几种材料（需求材料 / 已备齐 / 仍缺）；「按基础材料总数」把各材料的个数加起来（总需求 / 已有 / 缺口）。</li>
       <li><b>需求</b>：突破计划里所有材料逐层展开后的总量，<b>合成物优先用同名库存抵掉</b>，不够的才展开成基础材料。</li>
       <li><b>已有</b>：能抵掉的那部分基础材料库存——同名合成物直接抵同名需求；基础材料库存抵基础材料需求，<b>最多按需求计入</b>（需求 10 个粘土、你有 12 个，只算 10 个已有）。合成物不会“拆成”基础材料去抵别的基础材料缺口。</li>
       <li><b>缺口</b> = 需求 − 已有（不足 0 按 0 算）。</li>
@@ -146,8 +146,7 @@
         <input id="tarLevel" type="hidden" value="30">
         <button class="btn btn-primary btn-mini" id="btnAdd">加入计划</button>
       </div>
-      <div class="tip" style="margin-top:8px;">「当前等级上限」选游戏里显示的<b>等级上限</b>（不是面板等级）；还没突破过选 <b>10</b>。</div>
-      <div class="muted small" style="margin-top:6px;">选择角色后会出现稀有度 / 异名选择，普和彩的材料需求不同。同一把刀的不同形态可以分别加入，各算一条计划。误删计划可以点提示里的「撤销」找回。</div>
+      <div class="muted small" style="margin-top:6px;opacity:.85;">「当前等级上限」选游戏里显示的<b>等级上限</b>（不是面板等级）；还没突破过选 <b>10</b>。</div>
     </div>
 
     <div class="card">
@@ -159,7 +158,6 @@
         <button class="btn btn-primary" id="btnAll">全部计划</button>
         <button class="btn btn-soft" id="btnSel" disabled>勾选计算</button>
       </div>
-      <div class="tip" style="margin-bottom:0;">左边的勾选框用来选出要计算的计划，不会删除或改动已保存的计划。计算后缺口在本页下方显示，之后再改计划、勾选或背包，缺口会自动更新，需要看关卡再点「查看缺口来源」。</div>
     </div>
 
     <div class="card">
@@ -183,7 +181,6 @@
           <div class="bar-label"><span>整体进度</span><span id="sPct">0%</span></div>
           <div class="bar" id="sBarWrap"><i id="sBar" style="width:0%"></i></div>
           <div class="coin-note" id="sCoinNote"></div>
-          <div class="sum-foot" id="sumFoot"></div>
           <div id="sExtraTips" style="display:none;"></div>
         </div>
         <div class="seg" role="tablist" aria-label="结果视图">
@@ -2203,7 +2200,7 @@ function renderSummaryFromLast(){
   if(sc) sc.textContent = lastCalc.mode==="sel"
     ? "统计范围：已勾选的 "+lastCalc.count+" 条计划（勾选变化时自动更新）"
     : "统计范围：全部 "+lastCalc.count+" 条计划";
-  /* 两种统计口径：按材料种类（默认）/ 按基础材料总数（把各材料个数加起来）。主卡片显示选中的一种，另一种放在下面的「附加统计」 */
+  /* 两种统计口径：按材料种类（默认）/ 按基础材料总数（把各材料个数加起来），选中哪种哪些数字就按哪种算 */
   var M=list.length, N=list.filter(function(it){ return it.shortage<=0; }).length, K=M-N;
   var tNeed=0,tHave=0,tGap=0;
   list.forEach(function(it){ tNeed+=it.need; tHave+=Math.min(it.inventory,it.need); tGap+=it.shortage; });
@@ -2219,30 +2216,33 @@ function renderSummaryFromLast(){
   $("sPct").textContent=kind?("已备齐 "+N+" / "+M+" 种"):(pctQ+"%");
   $("sBar").style.width=(kind?pctK:pctQ)+"%";
   $("sBarWrap").className="bar"+(K>0?" warn":"");
-  $("sumFoot").innerHTML='<span class="sf-tag">附加统计</span>'+(kind
-    ? '基础材料总数 · 需求 '+tNeed+' · 已有 '+tHave+' · 缺口 '+tGap+'（备齐 '+pctQ+'%）'
-    : '按材料种类 · 需求 '+M+' 种 · 已备齐 '+N+' 种 · 仍缺 '+K+' 种');
   $("sCoinNote").textContent="所需小判总数：约 "+(lastCalc.coin||0)+"（合成合成物所需）";
-  /* 合成物抵扣 / 无配方警告 提示 */
-  var extraTips = [];
+  /* 已用掉库存合成物：灰色可收起小备注；无配方警告仍用提示条 */
+  var usedText = "", usedCount = 0;
   if(lastCalc.semiUsed && Object.keys(lastCalc.semiUsed).length > 0){
-    var usedText = Object.keys(lastCalc.semiUsed).map(function(k){
+    var usedKeys = Object.keys(lastCalc.semiUsed);
+    usedCount = usedKeys.length;
+    usedText = usedKeys.map(function(k){
       return mm(k) + " × " + lastCalc.semiUsed[k];
     }).join("、");
-    extraTips.push("已用掉库存合成物：" + usedText);
   }
+  var warnText = "";
   if(lastCalc.warnings && lastCalc.warnings.length > 0){
-    var warnText = lastCalc.warnings.map(function(k){ return mm(k); }).join("、");
-    extraTips.push("以下合成物无配方，已当作基础材料处理：" + warnText);
+    warnText = lastCalc.warnings.map(function(k){ return mm(k); }).join("、");
   }
   var extraBox = $("sExtraTips");
   if(extraBox){
-    if(extraTips.length > 0){
-      extraBox.innerHTML = extraTips.map(function(t){ return '<div class="tip">' + esc(t) + '</div>'; }).join("");
-      extraBox.style.display = "block";
-    } else {
-      extraBox.style.display = "none";
+    var openBefore = extraBox.querySelector("details.mini-note");
+    var keepOpen = !!(openBefore && openBefore.open);
+    var tipHtml = "";
+    if(usedCount > 0){
+      tipHtml += '<details class="mini-note"' + (keepOpen ? " open" : "") + '><summary>已用掉库存合成物 · ' + usedCount + ' 种</summary><div class="mini-note-b">' + esc(usedText) + '</div></details>';
     }
+    if(warnText){
+      tipHtml += '<div class="tip">' + esc("以下合成物无配方，已当作基础材料处理：" + warnText) + '</div>';
+    }
+    extraBox.innerHTML = tipHtml;
+    extraBox.style.display = tipHtml ? "block" : "none";
   }
   /* 视图切换 */
   document.querySelectorAll(".seg-btn").forEach(function(b){
