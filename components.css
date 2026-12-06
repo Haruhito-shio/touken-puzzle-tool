@@ -2722,6 +2722,35 @@ body{ min-height: 100vh; min-height: 100dvh; }
 .steps-toggle.on::before{
   background-size: 3px 5px, 3px 8px, 3px 11px;
 }
+
+/* 标题右侧按钮组：突破段 + 收起 */
+.sec-title .sec-tools{
+  position: absolute;
+  right: 0;
+  top: -1px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.sec-title .sec-tools .steps-toggle{ position: static; top: auto; right: auto; }
+
+/* 「收起」按钮：箭头收起时朝上，展开时朝下 */
+.fold-toggle{ padding-left: 10px !important; }
+.fold-toggle::before{
+  content: "";
+  background: none;
+  width: 7px;
+  height: 7px;
+  margin-right: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(-135deg);
+  transition: transform .35s var(--ease-spring);
+}
+.fold-toggle.on::before{ transform: translateY(1px) rotate(45deg); }
+
+/* 收起状态：计划列表与空提示一起隐藏，只保留标题、选择计数与两个计算按钮 */
+#planCard.folded #planBody{ display: none; }
 .steps-toggle:active{ transform: scale(.94); }
 @media (hover: hover) and (pointer: fine) {
   .steps-toggle:not(.on):hover{ background: #f3e1e7; color: var(--primary-text); }

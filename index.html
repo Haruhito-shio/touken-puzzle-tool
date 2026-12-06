@@ -149,14 +149,16 @@
       <div class="muted small" style="margin-top:6px;opacity:.85;">「当前等级上限」选游戏里显示的<b>等级上限</b>（不是面板等级）；还没突破过选 <b>10</b>。</div>
     </div>
 
-    <div class="card">
-      <div class="sec-title">我的突破计划<button type="button" class="steps-toggle" id="btnSteps" aria-pressed="false" title="显示 / 隐藏每条计划要突破的段">突破段</button></div>
-      <div id="planList"></div>
-      <div id="planEmpty" class="empty" style="display:none;"><div class="big">还没有突破计划</div>从上方添加一把刀剑</div>
-      <div class="row" style="justify-content:space-between;margin-top:8px;"><span class="muted" id="selCount"></span></div>
-      <div class="btn-row" style="margin-top:8px;">
-        <button class="btn btn-primary" id="btnAll">全部计划</button>
-        <button class="btn btn-soft" id="btnSel" disabled>勾选计算</button>
+    <div class="card" id="planCard">
+      <div class="sec-title">我的突破计划<span class="sec-tools"><button type="button" class="steps-toggle" id="btnSteps" aria-pressed="false" title="显示 / 隐藏每条计划要突破的段">突破段</button><button type="button" class="steps-toggle fold-toggle" id="btnPlanFold" aria-pressed="false" title="收起 / 展开计划列表">收起</button></span></div>
+      <div id="planBody">
+        <div id="planList"></div>
+        <div id="planEmpty" class="empty" style="display:none;"><div class="big">还没有突破计划</div>从上方添加一把刀剑</div>
+        <div class="row" style="justify-content:space-between;margin-top:8px;"><span class="muted" id="selCount"></span></div>
+        <div class="btn-row" style="margin-top:8px;">
+          <button class="btn btn-primary" id="btnAll">全部计划</button>
+          <button class="btn btn-soft" id="btnSel" disabled>勾选计算</button>
+        </div>
       </div>
     </div>
 
@@ -2189,6 +2191,20 @@ $("btnSteps").addEventListener("click",function(){
   applyStepsToggle();
 });
 applyStepsToggle();
+/* 收起计划列表：计划太多时一键折起，直接看到下方「材料缺口」，状态会记住 */
+var planFolded=false;
+try{ planFolded = localStorage.getItem("touken_plan_fold")==="1"; }catch(_){}
+function applyPlanFold(){
+  var card=$("planCard"), b=$("btnPlanFold");
+  if(card) card.classList.toggle("folded", planFolded);
+  if(b){ b.classList.toggle("on", planFolded); b.setAttribute("aria-pressed", planFolded?"true":"false"); b.textContent = planFolded ? "展开" : "收起"; }
+}
+$("btnPlanFold").addEventListener("click",function(){
+  planFolded=!planFolded;
+  try{ localStorage.setItem("touken_plan_fold",planFolded?"1":"0"); }catch(_){}
+  applyPlanFold();
+});
+applyPlanFold();
 var sumView="mat", onlyGap=false, whoOpen={}, swordMode="base", sumBasis="kind";
 try{ if(localStorage.getItem("touken_sum_basis")==="qty") sumBasis="qty"; }catch(_){}
 function renderSummaryFromLast(){
