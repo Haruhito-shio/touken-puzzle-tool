@@ -154,11 +154,11 @@
       <div id="planBody">
         <div id="planList"></div>
         <div id="planEmpty" class="empty" style="display:none;"><div class="big">还没有突破计划</div>从上方添加一把刀剑</div>
-        <div class="row" style="justify-content:space-between;margin-top:8px;"><span class="muted" id="selCount"></span></div>
-        <div class="btn-row" style="margin-top:8px;">
-          <button class="btn btn-primary" id="btnAll">全部计划</button>
-          <button class="btn btn-soft" id="btnSel" disabled>勾选计算</button>
-        </div>
+      </div>
+      <div class="row" style="justify-content:space-between;margin-top:8px;"><span class="muted" id="selCount"></span></div>
+      <div class="btn-row" style="margin-top:8px;">
+        <button class="btn btn-primary" id="btnAll">全部计划</button>
+        <button class="btn btn-soft" id="btnSel" disabled>勾选计算</button>
       </div>
     </div>
 
@@ -3024,6 +3024,18 @@ document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeAllSu
    更新日志弹窗
    ================================================================ */
 var CHANGELOG_DATA = [
+  {
+    ver: "新阶段数据",
+    date: "2026-12-16",
+    items: {
+      "数据更新": [
+        "新增 35→40 突破段，突破记录 174 → 240 条。",
+        "材料 69 → 87 种，合成配方 83 → 116 条；「双色牡丹饼」改名为「双色荻饼」。",
+        "部分刀的 35→40 段暂时还没统计到材料，先按不需要计。",
+        "突破计划面板可一键收起，收起后仍保留已选择条数和两个计算按钮。"
+      ]
+    }
+  },
   {
     ver: "第四章数据",
     date: "2026-12-05",
