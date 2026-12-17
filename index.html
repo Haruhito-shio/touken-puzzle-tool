@@ -119,7 +119,7 @@
       <ul><li>本工具的数据来自多位同事共同维护的在线表格（刀剣乱舞ぱずぎり统计）。每一个材料数量、每一条关卡掉落，都是大家一点一点整理、核对出来的成果，工具只是把它们搬到了更好查的地方。感谢每一位记录和更新数据的伙伴！</li></ul>
       <h3><span class="mk mk-memo" aria-hidden="true"></span>备注</h3>
       <ul><li>感谢各位同事使用！用着哪里不顺手、算出来的数字对不上，都请在xhs告诉我～</li></ul>
-      <p class="muted small">材料显示：中日文一致只显示一个（水），不一致显示 日文|中文（丸太|木材）；小判是货币，不占背包、不计缺口。背包、计划只存在本机浏览器里。</p>
+      <p class="muted small">材料显示：中日文一致只显示一个（水），不一致显示 日文|中文（丸太|原木）；小判是货币，不占背包、不计缺口。背包、计划只存在本机浏览器里。</p>
     </div>
   </section>
 
@@ -142,8 +142,8 @@
         <input id="curLevel" type="hidden" value="10">
         <span class="muted">→</span>
         <label class="small">目标</label>
-        <button type="button" class="var-badge stage-btn" id="tarBtn" data-stage="tar" aria-haspopup="true" aria-label="目标">30</button>
-        <input id="tarLevel" type="hidden" value="30">
+        <button type="button" class="var-badge stage-btn" id="tarBtn" data-stage="tar" aria-haspopup="true" aria-label="目标">40</button>
+        <input id="tarLevel" type="hidden" value="40">
         <button class="btn btn-primary btn-mini" id="btnAdd">加入计划</button>
       </div>
       <div class="muted small" style="margin-top:6px;opacity:.85;">「当前等级上限」选游戏里显示的<b>等级上限</b>（不是面板等级）；还没突破过选 <b>10</b>。</div>
@@ -253,14 +253,28 @@
 
   <!-- ===== 完整背包页 ===== -->
   <section id="view-inventory" class="view">
-    <div class="card">
-      <div class="sec-title">完整背包 <span class="sub">// 批量修改库存</span></div>
-      <div class="muted small" style="margin-bottom:8px;">列出所有材料（含合成物）。可搜索，直接输入数量或点 ＋ / － 加减；改完即存，所有页面缺口自动更新。</div>
+    <div class="card bag-card">
+      <div class="sec-title">背包库存管理 <span class="sub">// 填现有数量，改完即存</span></div>
       <div class="bag-tools">
-      <input type="search" class="input bag-search" placeholder="搜索材料：中文 / 日文 / 拼音首字母" autocomplete="off" aria-label="搜索材料">
-      <button type="button" class="bag-only" aria-pressed="false">只看已有库存</button>
-    </div>
-      <div id="invFull" class="bag-items" style="padding:0;"></div>
+        <input type="search" class="input bag-search" placeholder="搜索材料 / 拼音首字母" autocomplete="off" aria-label="搜索材料">
+        <button type="button" class="bag-only" aria-pressed="false">只看已有库存</button>
+        <button type="button" class="bag-more-btn" aria-label="批量操作" aria-expanded="false">⋯</button>
+      </div>
+      <div class="bag-tabs" role="tablist" aria-label="材料类型">
+        <button type="button" class="bag-tab on" data-bagtype="all" role="tab" aria-selected="true">全部 <span class="bt-n"></span></button>
+        <button type="button" class="bag-tab" data-bagtype="base" role="tab" aria-selected="false">原材料 <span class="bt-n"></span></button>
+        <button type="button" class="bag-tab" data-bagtype="crafted" role="tab" aria-selected="false">合成物 <span class="bt-n"></span></button>
+      </div>
+      <div class="bag-actions" hidden>
+        <button type="button" class="bag-act" data-bag-act="add10">批量 +10</button>
+        <button type="button" class="bag-act" data-bag-act="clear">一键清零</button>
+        <span class="bag-act-hint">作用于当前筛选结果</span>
+      </div>
+      <div id="invFull" class="bag-items"></div>
+      <div class="bag-foot">
+        <span class="bag-stat"></span>
+        <span class="bag-tip">点击数字可直接输入，回车保存</span>
+      </div>
     </div>
   </section>
 
@@ -273,15 +287,29 @@
 <div id="bagMask"></div>
 <aside id="bagDrawer">
   <div class="drawer-head">
-    <b>背包材料</b>
+    <b>背包库存管理</b>
     <button class="icon-btn" id="bagClose">✕ 关闭</button>
   </div>
   <div class="bag-tools">
-  <input type="search" class="input bag-search" placeholder="搜索材料：中文 / 日文 / 拼音首字母" autocomplete="off" aria-label="搜索材料">
-  <button type="button" class="bag-only" aria-pressed="false">只看已有库存</button>
-</div>
+    <input type="search" class="input bag-search" placeholder="搜索材料 / 拼音首字母" autocomplete="off" aria-label="搜索材料">
+    <button type="button" class="bag-only" aria-pressed="false">只看已有库存</button>
+    <button type="button" class="bag-more-btn" aria-label="批量操作" aria-expanded="false">⋯</button>
+  </div>
+  <div class="bag-tabs" role="tablist" aria-label="材料类型">
+    <button type="button" class="bag-tab on" data-bagtype="all" role="tab" aria-selected="true">全部 <span class="bt-n"></span></button>
+    <button type="button" class="bag-tab" data-bagtype="base" role="tab" aria-selected="false">原材料 <span class="bt-n"></span></button>
+    <button type="button" class="bag-tab" data-bagtype="crafted" role="tab" aria-selected="false">合成物 <span class="bt-n"></span></button>
+  </div>
+  <div class="bag-actions" hidden>
+    <button type="button" class="bag-act" data-bag-act="add10">批量 +10</button>
+    <button type="button" class="bag-act" data-bag-act="clear">一键清零</button>
+    <span class="bag-act-hint">作用于当前筛选结果</span>
+  </div>
   <div class="bag-items" id="invDrawer"></div>
-  <div class="muted small" style="text-align:center;padding:4px 0 10px;">填现有数量 · 合成物优先抵扣 · 改完即存</div>
+  <div class="bag-foot drawer-foot">
+    <span class="bag-stat"></span>
+    <span class="bag-tip">点击数字可直接输入，回车保存</span>
+  </div>
 </aside>
 
 <!-- ===== 底部导航 ===== -->
@@ -322,6 +350,7 @@
 </div>
 
 <script src="game-data.js"></script>
+<script src="assets/bag/icons.js"></script>
 <script>
 /* ================================================================
    刀剑乱舞材料规划工具 · V3
@@ -368,6 +397,20 @@ var inventory = loadJSON("touken_inventory", {});
     return isFinite(p.currentLevel) && isFinite(p.targetLevel);
   });
   try{ if(!localStorage.getItem("touken_schema")) localStorage.setItem("touken_schema","1"); }catch(e){}
+})();
+
+/* 背包按材料名存数量，材料改名后旧名字的数量会「失联」：启动时把旧名的数量并到新名下，再删掉旧名（可重复执行，无副作用） */
+var MATERIAL_RENAMES = {"蚌":"珍珠贝","椿":"山茶花","豪华的布":"华丽的布","木材":"原木","味增汤":"味噌汤","味增":"味噌","面包":"豆沙包","双色牡丹饼":"双色荻饼"};
+(function migrateInvNames(){
+  var changed=false;
+  Object.keys(MATERIAL_RENAMES).forEach(function(oldName){
+    if(!Object.prototype.hasOwnProperty.call(inventory, oldName)) return;
+    var n=Number(inventory[oldName])||0;
+    if(n>0) inventory[MATERIAL_RENAMES[oldName]]=(Number(inventory[MATERIAL_RENAMES[oldName]])||0)+n;
+    delete inventory[oldName];
+    changed=true;
+  });
+  if(changed) saveJSON("touken_inventory",inventory);
 })();
 
 /* 每条计划有自己的编号 id：同一把刀可以同时规划多个形态。旧数据没有 id → 启动时自动补上 */
@@ -433,7 +476,7 @@ function askConfirm(opt,onOk){
   ok.onclick=function(){ close(); if(onOk) onOk(); };
   mask.onclick=function(e){ if(e.target===mask) close(); };
 }
-/* 材料显示名：中日文一致只显示一个（水）；不一致显示 日文|中文（丸太|木材） */
+/* 材料显示名：中日文一致只显示一个（水）；不一致显示 日文|中文（丸太|原木） */
 function mm(name){
   var m=materials[name]; if(!m) return name;
   return (m.ja && m.ja!==m.zh) ? m.ja+"|"+m.zh : (m.zh||name);
@@ -512,7 +555,7 @@ function renderAddStageBtns(){
     var inp=$(x[1]), btn=$(x[2]); if(!inp||!btn) return;
     var v=parseInt(inp.value,10), d=stageShown(v,nodes,x[0]);
     if(nodes.length && (isNaN(v) || d.custom || (x[0]==="tar" && v<=nodes[0]))){
-      v = x[0]==="cur" ? nodes[0] : (nodes.indexOf(30)>=0 ? 30 : nodes[nodes.length-1]);
+      v = x[0]==="cur" ? nodes[0] : (nodes.indexOf(40)>=0 ? 40 : nodes[nodes.length-1]);
       d=stageShown(v,nodes,x[0]);
     }
     if(nodes.length) inp.value=d.shown;
@@ -931,63 +974,235 @@ document.querySelectorAll(".entry-card").forEach(function(c){
 /* ================================================================
    背包抽屉 / 完整背包
    ================================================================ */
-var bagQuery = "", bagOnlyHave = false;
-function renderInvList(id){
-  var box=$(id); box.innerHTML="";
+var bagQuery = "", bagOnlyHave = false, bagType = "all", bagMenuOpen = false;
+function bagTypeOf(name){
+  var m = materials[name];
+  return (m && m.type === "crafted") ? "crafted" : "base";
+}
+/* 含汉字的材料补上五十音读音，仅用于按日文顺序排序 */
+var BAG_YOMI = {
+  "真珠貝":"しんじゅがい",
+  "椿":"つばき",
+  "火打ち石":"ひうちいし",
+  "大豆":"だいず",
+  "お米":"おこめ",
+  "骨付き肉":"ほねつきにく",
+  "卵":"たまご",
+  "元結":"もとゆい",
+  "鬼のツノ":"おにのつの",
+  "昆布":"こんぶ",
+  "豪華な布":"ごうかなぬの",
+  "トラの毛皮":"とらのけがわ",
+  "お花":"おはな",
+  "丈夫な木材":"じょうぶなもくざい",
+  "大根":"だいこん",
+  "麦":"むぎ",
+  "丸太":"まるた",
+  "ふさふさの毛":"ふさふさのけ",
+  "手旗":"てばた",
+  "獣の牙":"けもののきば",
+  "木の枝":"きのえだ",
+  "水":"みず",
+  "桃":"もも",
+  "鉄":"てつ",
+  "雪玉":"ゆきだま",
+  "塩":"しお",
+  "葉っぱ":"はっぱ",
+  "油":"あぶら",
+  "羽衣":"はごろも",
+  "みかげ石":"みかげいし",
+  "粘土":"ねんど",
+  "獣の爪":"けもののつめ",
+  "お茶碗":"おちゃわん",
+  "囲碁":"いご",
+  "二色おはぎ":"にしきおはぎ",
+  "太刀の心得":"たちのこころえ",
+  "花札":"はなふだ",
+  "お団子":"おだんご",
+  "鍬":"くわ",
+  "打刀の心得":"うちがたなのこころえ",
+  "お椀":"おわん",
+  "花の蜜":"はなのみつ",
+  "紙":"かみ",
+  "筆":"ふで",
+  "大太刀の心得":"おおだちのこころえ",
+  "臼と杵":"うすときね",
+  "書き物道具":"かきものどうぐ",
+  "薙刀の心得":"なぎなたのこころえ",
+  "槍の心得":"やりのこころえ",
+  "お味噌汁":"おみそしる",
+  "短刀の心得":"たんとうのこころえ",
+  "味噌":"みそ",
+  "脇差の心得":"わきざしのこころえ",
+  "お餅":"おもち",
+  "電卓":"でんたく",
+  "お料理道具":"おりょうりどうぐ",
+  "お香":"おこう",
+  "釣竿":"つりざお",
+  "竹ぼうき":"たけぼうき",
+  "桜もち":"さくらもち",
+  "羽毛布団":"うもうふとん",
+  "針とお椀":"はりとおわん",
+  "玉手箱":"たまてばこ",
+  "掃除機":"そうじき",
+  "重箱弁当":"じゅうばこべんとう",
+  "醤油":"しょうゆ",
+  "本膳料理":"ほんぜんりょうり",
+  "お茶":"おちゃ",
+  "お茶漬け":"おちゃづけ",
+  "精進料理":"しょうじんりょうり",
+  "旗":"はた",
+  "最新式釣竿":"さいしんしきつりざお",
+  "懐石料理":"かいせきりょうり",
+  "乳鉢":"にゅうばち",
+  "笠":"かさ",
+  "鍋":"なべ",
+  "天ぷら":"てんぷら",
+  "蓝色颜料":"あいいろがんりょう",
+  "黄色颜料":"きいろがんりょう",
+  "红色颜料":"あかいろがんりょう"
+};
+/* 全部材料按日文名（五十音）排序，同音时再按中文名兜底 */
+var bagJaCollator = new Intl.Collator("ja", {numeric:true, sensitivity:"base"});
+function bagJa(name){
+  var m = materials[name];
+  if(!m) return name;
+  return BAG_YOMI[m.ja] || m.ja || name;
+}
+function bagSorted(){
+  return Object.keys(materials).sort(function(a,b){
+    return bagJaCollator.compare(bagJa(a), bagJa(b)) || a.localeCompare(b, "zh");
+  });
+}
+function bagList(){
   var kw = bagQuery.trim();
-  /* 所有材料（基础 + 合成物），基础在前，合成物在后，同类按中文名排序 */
-  var all = Object.keys(materials).sort(function(a,b){
-    var ta = (materials[a] && materials[a].type) || "base";
-    var tb = (materials[b] && materials[b].type) || "base";
-    if(ta !== tb) return ta === "base" ? -1 : 1;
-    return a.localeCompare(b, "zh");
-  }).filter(function(name){
+  return bagSorted().filter(function(name){
+    if(bagType !== "all" && bagTypeOf(name) !== bagType) return false;
     if(bagOnlyHave && !(inventory[name] > 0)) return false;
     return !kw || matchKw("bag", name, kw);
   });
-  if(all.length===0){
+}
+function bagHaveCount(){
+  var n = 0;
+  Object.keys(materials).forEach(function(k){ if(inventory[k] > 0) n++; });
+  return n;
+}
+function bagIconHTML(name){
+  var file = (window.BAG_ICONS || {})[name];
+  if(file) return '<span class="bi-ico"><img src="' + esc(file) + '" alt="" loading="lazy" decoding="async"></span>';
+  var ch = (materials[name] && (materials[name].zh || name)) || name;
+  return '<span class="bi-ico bi-ico-ph" aria-hidden="true">' + esc(String(ch).slice(0,1)) + '</span>';
+}
+function renderInvList(id){
+  var box=$(id); box.innerHTML="";
+  var list = bagList();
+  if(list.length===0){
     var e=document.createElement("div"); e.className="bag-empty";
-    e.textContent = bagOnlyHave && !kw ? "背包里还没有库存" : "没有匹配的材料";
-    box.appendChild(e); return;
+    e.textContent = bagOnlyHave && !bagQuery.trim() ? "背包里还没有库存" : "没有匹配的材料";
+    box.appendChild(e); updateBagChrome(); return;
   }
-  all.forEach(function(name){
+  var html = "";
+  list.forEach(function(name){
     var m = materials[name];
-    var isSemi = m && m.type === "crafted";
-    var d = document.createElement("div");
-    d.className = "bag-item" + (isSemi ? " bag-item-semi" : "");
+    var isSemi = bagTypeOf(name) === "crafted";
     var n = esc(mm(name));
-    d.innerHTML = '<span class="bi-name">' + n
-                + (isSemi ? ' <span class="bag-semi-tag">合成物</span>' : '')
-                + '</span>'
-                + '<span class="bi-ctl">'
-                + '<button type="button" class="bi-step" data-step="-1" aria-label="减少' + n + '">−</button>'
-                + '<input type="number" inputmode="numeric" class="input num" min="0" data-inv="' + esc(name) + '" value="' + (inventory[name] || 0) + '" aria-label="' + n + '库存">'
-                + '<button type="button" class="bi-step" data-step="1" aria-label="增加' + n + '">+</button>'
-                + '</span>';
-    box.appendChild(d);
+    html += '<div class="bag-item' + (isSemi ? ' bag-item-semi' : '') + '">'
+          + bagIconHTML(name)
+          + '<span class="bi-main">'
+          +   '<span class="bi-name">' + n + '</span>'
+          + '</span>'
+          + '<span class="bi-ctl">'
+          +   '<button type="button" class="bi-step" data-step="-1" aria-label="减少' + n + '">−</button>'
+          +   '<input type="number" inputmode="numeric" class="input num" min="0" data-inv="' + esc(name) + '" value="' + (inventory[name] || 0) + '" aria-label="' + n + '库存">'
+          +   '<button type="button" class="bi-step" data-step="1" aria-label="增加' + n + '">+</button>'
+          + '</span>'
+          + '</div>';
   });
+  box.innerHTML = html;
+  updateBagChrome();
+}
+/* 页签数量 / 只看已有库存的条数 / 底部统计：两处入口共用 */
+function updateBagChrome(){
+  var counts = { all: 0, base: 0, crafted: 0 };
+  Object.keys(materials).forEach(function(k){ counts.all++; counts[bagTypeOf(k)]++; });
+  document.querySelectorAll(".bag-tab").forEach(function(b){
+    var t = b.getAttribute("data-bagtype");
+    b.classList.toggle("on", t === bagType);
+    b.setAttribute("aria-selected", t === bagType ? "true" : "false");
+    var num = b.querySelector(".bt-n");
+    if(num) num.textContent = counts[t] || 0;
+  });
+  var have = bagHaveCount();
+  document.querySelectorAll(".bag-only").forEach(function(b){
+    b.classList.toggle("on", bagOnlyHave);
+    b.setAttribute("aria-pressed", bagOnlyHave ? "true" : "false");
+    b.textContent = "只看已有库存 (" + have + ")";
+  });
+  var list = bagList();
+  var inList = 0;
+  list.forEach(function(n){ if(inventory[n] > 0) inList++; });
+  var txt = "共 " + list.length + " 种材料 · 已有 " + inList + " 种";
+  document.querySelectorAll(".bag-stat").forEach(function(s){ s.textContent = txt; });
 }
 function renderBagLists(){
   renderInvList("invFull");
   if($("bagDrawer").style.display==="flex") renderInvList("invDrawer");
 }
-/* 搜索 / 只看已有库存：背包抽屉和完整背包页共用同一份状态 */
+/* 搜索 / 只看已有库存 / 类型页签：背包抽屉和完整背包页共用同一份状态 */
 document.addEventListener("input",function(e){
   if(!e.target.classList || !e.target.classList.contains("bag-search")) return;
   bagQuery=e.target.value;
   document.querySelectorAll(".bag-search").forEach(function(i){ if(i!==e.target) i.value=bagQuery; });
   renderBagLists();
 });
+function applyBagMenu(){
+  document.querySelectorAll(".bag-actions").forEach(function(a){ a.hidden = !bagMenuOpen; });
+  document.querySelectorAll(".bag-more-btn").forEach(function(b){
+    b.classList.toggle("on", bagMenuOpen);
+    b.setAttribute("aria-expanded", bagMenuOpen ? "true" : "false");
+  });
+}
+function bagBatch(kind){
+  var list = bagList();
+  if(!list.length){ toast("当前筛选没有材料"); return; }
+  bagMenuOpen=false; applyBagMenu();
+  var snapshot = JSON.parse(JSON.stringify(inventory));
+  function restore(){
+    inventory = snapshot;
+    saveJSON("touken_inventory", inventory);
+    renderBagLists(); refreshCalc(); toast("已撤销");
+  }
+  if(kind==="add10"){
+    list.forEach(function(n){ inventory[n] = (inventory[n] || 0) + 10; });
+    saveJSON("touken_inventory", inventory);
+    renderBagLists(); refreshCalc();
+    toast("已给 " + list.length + " 种材料 +10", {label:"撤销", fn:restore});
+  }else if(kind==="clear"){
+    askConfirm({
+      title:"一键清零",
+      body:"当前筛选的 <b>" + list.length + "</b> 种材料库存会清零，不在筛选内的材料不受影响。",
+      ok:"清零"
+    }, function(){
+      list.forEach(function(n){ inventory[n] = 0; });
+      saveJSON("touken_inventory", inventory);
+      renderBagLists(); refreshCalc();
+      toast("已清零 " + list.length + " 种材料", {label:"撤销", fn:restore});
+    });
+  }
+}
 document.addEventListener("click",function(e){
+  var mb=e.target.closest(".bag-more-btn");
+  if(mb){ bagMenuOpen=!bagMenuOpen; applyBagMenu(); return; }
+  var tb=e.target.closest(".bag-tab");
+  if(tb){ bagType=tb.getAttribute("data-bagtype"); renderBagLists(); return; }
+  var ab=e.target.closest("[data-bag-act]");
+  if(ab){ bagBatch(ab.getAttribute("data-bag-act")); return; }
   var b=e.target.closest(".bag-only"); if(!b) return;
   bagOnlyHave=!bagOnlyHave;
-  document.querySelectorAll(".bag-only").forEach(function(x){
-    x.classList.toggle("on",bagOnlyHave); x.setAttribute("aria-pressed",bagOnlyHave?"true":"false");
-  });
   renderBagLists();
 });
-function openBag(){ renderInvList("invDrawer"); $("bagMask").style.display="block"; $("bagDrawer").style.display="flex"; }
-function closeBag(){ $("bagMask").style.display="none"; $("bagDrawer").style.display="none"; }
+function openBag(){ bagMenuOpen=false; renderInvList("invDrawer"); applyBagMenu(); $("bagMask").style.display="block"; $("bagDrawer").style.display="flex"; }
+function closeBag(){ bagMenuOpen=false; applyBagMenu(); $("bagMask").style.display="none"; $("bagDrawer").style.display="none"; }
 $("bagBtn").addEventListener("click",openBag);
 
 /* ふでのすけ 被点 → 撒小爪印 */
@@ -1028,6 +1243,7 @@ function commitInv(input){
   input.value=inventory[name];
   saveJSON("touken_inventory",inventory);
   toast("已存背包："+mm(name)+" × "+inventory[name]);
+  updateBagChrome();
   /* 已算过 → 用新库存重算 */
   refreshCalc();
 }
@@ -1081,7 +1297,7 @@ var fortuneLines={
     "今早的粥里，似乎混进了一点点甜味。",
     "烛台切光忠宣布要研发新菜品，厨房周围的气氛变得有些紧张。",
     "歌仙兼定认为今天的摆盘破坏了食材本身的美感，正在重新布置。",
-    "{s}想给味增汤里加点『惊喜』，被药研藤四郎冷静地阻止了。",
+    "{s}想给味噌汤里加点『惊喜』，被药研藤四郎冷静地阻止了。",
     "{s}和{t}为最后一块玉子烧僵持不下，决定用猜拳分胜负。",
     "饭团里被悄悄塞进了梅干，吃到的人表情十分精彩。",
     "堀川国广在帮和泉守兼定准备便当，往里面塞满了对方不爱吃的蔬菜。",
@@ -1439,7 +1655,7 @@ var foxCommentsByCat = {
   "🍡 厨房": [
     "今天的食材预算…好像又有点紧张了呢。",
     "烛台切大人的新菜谱，看起来非常…有挑战性。",
-    "歌仙大人因为味增的产地问题，和大家讨论了一上午。",
+    "歌仙大人因为味噌的产地问题，和大家讨论了一上午。",
     "是谁又把砂糖和盐的罐子换过来了呀……",
     "今天的点心是红豆馅的，不知道会不会有人不喜欢呢。",
     "厨房的地板，今天也被擦得能反光了。",
@@ -1450,7 +1666,7 @@ var foxCommentsByCat = {
     "今天的厨房值日，好像又忘了刷锅……",
     "桑名大人送来的蔬菜上，还带着新鲜的泥土。",
     "冰箱里最后一块蛋糕……不见了。",
-    "今天的味增汤，咸淡刚刚好呢。",
+    "今天的味噌汤，咸淡刚刚好呢。",
     "嗯……今天的厨房，似乎格外和平呢。",
     "狐之助也想尝一口那个看起来很好吃的玉子烧……",
     "今天的晚饭，飘着一股海洋的味道。",
@@ -2161,9 +2377,9 @@ function renderPlans(){
   '<button class="icon-btn" data-del="'+esc(p.id)+'" aria-label="删除">✕</button>'+
   '<div class="plan-sub">'+badge+
     '<div class="lv-row">'+
-      '<span class="lv-t">上限</span>'+stageBtnHTML("cur",p.currentLevel,nodes,idAttr)+
+      stageBtnHTML("cur",p.currentLevel,nodes,idAttr)+
       '<span class="lv-arrow" aria-hidden="true"></span>'+
-      '<span class="lv-t">目标</span>'+stageBtnHTML("tar",p.targetLevel,nodes,idAttr)+
+      stageBtnHTML("tar",p.targetLevel,nodes,idAttr)+
     '</div>'+
   '</div>'+
   '<div class="plan-steps'+(st.warn?" warn":"")+'">'+esc(st.txt)+'</div>'+
@@ -2846,7 +3062,7 @@ var SUG = {
   synSearch:  { box:"synSuggest",   multi:true,  list:craftedNames,                     label:mm,                          sel:function(x){return synSelected.indexOf(x)>=0;} }
 };
 /* 拼音表：每项 "首字母 全拼"，多音字可再追加一组（空格分隔，成对） */
-var PY = {"太郎太刀":"tltd tailangtaidao","次郎太刀":"cltd cilangtaidao","石切丸":"sqw shiqiewan","萤丸":"yw yingwan","三日月宗近":"sryzj sanriyuezongjin","小狐丸":"xhw xiaohuwan","一期一振":"yqyz yiqiyizhen","烛台切光忠":"ztqgz zhutaiqieguangzhong","大包平":"dbp dabaoping","莺丸":"yw yingwan","鹤丸国永":"hwgy hewanguoyong","狮子王":"szw shiziwang","江雪左文字":"jxzwz jiangxuezuowenzi","笹贯":"zg zhuguan tg tiguan","山伏国广":"sfgg shanfuguoguang","歌仙兼定":"gxjd gexianjianding","宗三左文字":"zszwz zongsanzuowenzi","压切长谷部":"yqcgb yaqiechanggubu","加州清光":"jzqg jiazhouqingguang","大和守安定":"dhsad daheshouanding","和泉守兼定":"hqsjd hequanshoujianding","陆奥守吉行":"lasjx luaoshoujixing","丰前江":"fqj fengqianjiang","山姥切国广":"slqgg shanlaoqieguoguang smqgg shanmuqieguoguang","大俱利伽罗":"djljl dajulijialuo","同田贯正国":"ttgzg tongtianguanzhengguo","蜂须贺虎彻":"fxhhc fengxuhehuche","鸣狐":"mh minghu","笑面青江":"xmqj xiaomianqingjiang","鲶尾藤四郎":"nwtsl nianweitengsilang","骨喰藤四郎":"gctsl gucantengsilang","堀川国广":"kcgg kuchuanguoguang","乱藤四郎":"ltsl luantengsilang","小夜左文字":"xyzwz xiaoyezuowenzi","爱染国俊":"argj airanguojun","今剑":"jj jinjian","平野藤四郎":"pytsl pingyetengsilang","厚藤四郎":"htsl houtengsilang","前田藤四郎":"qttsl qiantiantengsilang","秋田藤四郎":"qttsl qiutiantengsilang","五虎退":"wht wuhutui","药研藤四郎":"yytsl yaoyantengsilang","御手杵":"ysc yushouchu","蜻蛉切":"qlq qinglingqie","岩融":"yr yanrong","粘土":"nt niantu","打火石":"dhs dahuoshi","木材":"mc mucai","兽牙":"sy shouya","铁":"t tie","鳞片":"lp linpian","大米":"dm dami","盐":"y yan","大豆":"dd dadou","树枝":"sz shuzhi","御影石":"yys yuyingshi","花":"h hua","水":"s shui","蓬松的毛":"psdm pengsongdemao","珊瑚":"sh shanhu","叶子":"yz yezi","桃子":"tz taozi","鬼的角":"gdj guidejiao","蚌":"b bang","手旗":"sq shouqi","虎皮":"hp hupi","骰子":"tz touzi","蟹钳":"xq xieqian","海带":"hd haidai","麦":"m mai","油":"y you","螺丝":"ls luosi","蜡烛":"lz lazhu","带骨肉":"dgr daigurou","鱼":"y yu","蛋":"d dan","发绳":"fs fasheng","羽衣":"yy yuyi","茶碗":"cw chawan","围棋":"wq weiqi","双色牡丹饼":"ssmdb shuangsemudanbing","算盘":"sp suanpan","太刀的心得":"tddxd taidaodexinde","花札":"hz huazha","团子":"tz tuanzi","锄头":"ct chutou","打刀的心得":"dddxd dadaodexinde","碗":"w wan","花蜜":"hm huami","锤子":"cz chuizi","纸":"z zhi","笔":"b bi","大太刀的心得":"dtddxd dataidaodexinde","臼与杵":"jyc jiuyuchu","书写道具":"sxdj shuxiedaoju","薙刀的心得":"tddxd tidaodexinde","天妇罗":"tfl tianfuluo","枪的心得":"qdxd qiangdexinde","双六":"sl shuangliu","味增汤":"wzt weizengtang","短刀的心得":"dddxd duandaodexinde","味增":"wz weizeng","胁差的心得":"xcdxd xiechadexinde","面包":"mb mianbao","黄色颜料":"hsyl huangseyanliao","红色颜料":"hsyl hongseyanliao","蓝色颜料":"lsyl lanseyanliao"};
+var PY = {"太郎太刀":"tltd tailangtaidao","次郎太刀":"cltd cilangtaidao","石切丸":"sqw shiqiewan","萤丸":"yw yingwan","三日月宗近":"sryzj sanriyuezongjin","小狐丸":"xhw xiaohuwan","一期一振":"yqyz yiqiyizhen","烛台切光忠":"ztqgz zhutaiqieguangzhong","大包平":"dbp dabaoping","莺丸":"yw yingwan","鹤丸国永":"hwgy hewanguoyong","狮子王":"szw shiziwang","江雪左文字":"jxzwz jiangxuezuowenzi","笹贯":"zg zhuguan tg tiguan","山伏国广":"sfgg shanfuguoguang","歌仙兼定":"gxjd gexianjianding","宗三左文字":"zszwz zongsanzuowenzi","压切长谷部":"yqcgb yaqiechanggubu","加州清光":"jzqg jiazhouqingguang","大和守安定":"dhsad daheshouanding","和泉守兼定":"hqsjd hequanshoujianding","陆奥守吉行":"lasjx luaoshoujixing","丰前江":"fqj fengqianjiang","山姥切国广":"slqgg shanlaoqieguoguang smqgg shanmuqieguoguang","大俱利伽罗":"djljl dajulijialuo","同田贯正国":"ttgzg tongtianguanzhengguo","蜂须贺虎彻":"fxhhc fengxuhehuche","鸣狐":"mh minghu","笑面青江":"xmqj xiaomianqingjiang","鲶尾藤四郎":"nwtsl nianweitengsilang","骨喰藤四郎":"gctsl gucantengsilang","堀川国广":"kcgg kuchuanguoguang","乱藤四郎":"ltsl luantengsilang","小夜左文字":"xyzwz xiaoyezuowenzi","爱染国俊":"argj airanguojun","今剑":"jj jinjian","平野藤四郎":"pytsl pingyetengsilang","厚藤四郎":"htsl houtengsilang","前田藤四郎":"qttsl qiantiantengsilang","秋田藤四郎":"qttsl qiutiantengsilang","五虎退":"wht wuhutui","药研藤四郎":"yytsl yaoyantengsilang","御手杵":"ysc yushouchu","蜻蛉切":"qlq qinglingqie","岩融":"yr yanrong","粘土":"nt niantu","打火石":"dhs dahuoshi","原木":"ym yuanmu","兽牙":"sy shouya","铁":"t tie","鳞片":"lp linpian","大米":"dm dami","盐":"y yan","大豆":"dd dadou","树枝":"sz shuzhi","御影石":"yys yuyingshi","花":"h hua","水":"s shui","蓬松的毛":"psdm pengsongdemao","珊瑚":"sh shanhu","叶子":"yz yezi","桃子":"tz taozi","鬼的角":"gdj guidejiao","珍珠贝":"zzb zhenzhubei","手旗":"sq shouqi","虎皮":"hp hupi","骰子":"tz touzi","蟹钳":"xq xieqian","海带":"hd haidai","麦":"m mai","油":"y you","螺丝":"ls luosi","蜡烛":"lz lazhu","带骨肉":"dgr daigurou","鱼":"y yu","蛋":"d dan","发绳":"fs fasheng","羽衣":"yy yuyi","茶碗":"cw chawan","围棋":"wq weiqi","双色荻饼":"ssdb shuangsedibing","算盘":"sp suanpan","太刀的心得":"tddxd taidaodexinde","花札":"hz huazha","团子":"tz tuanzi","锄头":"ct chutou","打刀的心得":"dddxd dadaodexinde","碗":"w wan","花蜜":"hm huami","锤子":"cz chuizi","纸":"z zhi","笔":"b bi","大太刀的心得":"dtddxd dataidaodexinde","臼与杵":"jyc jiuyuchu","书写道具":"sxdj shuxiedaoju","薙刀的心得":"tddxd tidaodexinde","天妇罗":"tfl tianfuluo","枪的心得":"qdxd qiangdexinde","双六":"sl shuangliu","味噌汤":"wct weicengtang","短刀的心得":"dddxd duandaodexinde","味噌":"wc weiceng","胁差的心得":"xcdxd xiechadexinde","豆沙包":"dsb doushabao","黄色颜料":"hsyl huangseyanliao","红色颜料":"hsyl hongseyanliao","蓝色颜料":"lsyl lanseyanliao"};
 /* 转换工具生成的拼音表（game-data.js 里的 pinyin）优先于上面内置的；新增的刀剑 / 材料靠它支持拼音搜索 */
 (function(){ var gp=data.pinyin; if(gp && typeof gp==="object") Object.keys(gp).forEach(function(k){ if(typeof gp[k]==="string") PY[k]=gp[k]; }); })();
 /* 数据文件（game-data.js）里带了 pinyin 字段就以它为准：表格新增的刀剑 / 材料不用再改页面；没有这个字段时用上面内置的这份 */
@@ -3025,14 +3241,31 @@ document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeAllSu
    ================================================================ */
 var CHANGELOG_DATA = [
   {
+    ver: "数据大更新",
+    date: "2026-12-17",
+    items: {
+      "数据更新": [
+        "新增 6 个合成物：茶、茶泡饭、多层便当、研钵、斗笠、锅，合成配方和用量都已录入。",
+        "7 种材料改名：蚌→珍珠贝、椿→山茶花、豪华的布→华丽的布、木材→原木、味增汤→味噌汤、味增→味噌、面包→豆沙包。",
+        "所有合成物都有小判花费了：之前缺的（饭团、酱油、吸尘器、旗帜、精进料理、本膳料理、怀石料理、最新式钓竿、珍宝匣等）现在都会算进合成清单。",
+        "突破材料除了五虎退【普·ほうき係】的 4 个阶段（10→20、20→30、30→35、35→40），其他刀剑形态都齐了。",
+        "没有异名的形态现在显示为「戦装束」（普、彩都有），其余形态沿用原有异名，比如「普 · ほうき係」；老计划不用重设。"
+      ],
+      "背包改版": [
+        "完整背包页和侧边抽屉都换了样子：每种材料配图标，按日文五十音排序，− / 数量 / + 缩小一档，去掉类型标签和厚重阴影，看着更清爽。",
+        "两处都能搜索、只看已有库存、切换页签；⋯ 菜单里的「批量 +10」「一键清零」只作用于当前筛选结果，改错能撤销。"
+      ]
+    }
+  },
+  {
     ver: "新阶段数据",
     date: "2026-12-16",
     items: {
       "数据更新": [
-        "所有刀剑（每个形态）都能规划到 40 级了，突破段新增 35→40；大部分段已带材料数据，少数源表还没统计的暂时按不需要计，补上后会更新。",
-        "材料多了 19 种：饭团、樱饼、钓竿、针与碗、羽绒被、精进料理、本膳料理等，部分合成配方也一并更新。",
-        "「双色牡丹饼」改名为「双色荻饼」，背包数量和已有计划不受影响。",
-        "突破计划面板可一键收起，收起后仍保留已选择条数和两个计算按钮。"
+        "每个刀剑形态都能规划到 40 级了：新增 35→40 一段突破。",
+        "新增 19 个合成物：饭团、樱饼、钓竿、竹扫帚、羽绒被、针与碗、精进料理、本膳料理、怀石料理、珍宝匣等，配方从 83 条加到 116 条。",
+        "1 种材料改名：双色牡丹饼→双色荻饼，是同一种材料换了写法。",
+        "突破计划列表可以一键收起，收起后仍保留已选条数和两个计算按钮。"
       ]
     }
   },
@@ -3042,7 +3275,7 @@ var CHANGELOG_DATA = [
     items: {
       "数据更新": [
         "第四章 16 关（4-2 ~ 4-41）掉落已录入，关卡 36 → 52。",
-        "新增 7 种材料：蘑菇、兽爪、豪华的布、雪球、结实的木材、萝卜、椿。",
+        "新增 7 种材料：蘑菇、兽爪、华丽的布、雪球、结实的木材、萝卜、山茶花。",
         "5 个形态的异名改为日文原文（如 陆奥守吉行·勇気百寸），只改显示名，材料数量不变，已有计划不受影响。"
       ]
     }
@@ -3122,7 +3355,7 @@ var CHANGELOG_DATA = [
         "当前全量数据汇总：刀男角色 42 把、突破阶段记录 141 条、材料总数 62 个（基础材料 36 / 合成物 26）、合成配方 83 条（包含 26 个成品）、关卡掉落清单 36 关。",
         "稀有度分布明细确认：稀有度组合共 47 块（普/彩分开计算）。其中包含 5 把拥有普、彩双套的刀男（太郎太刀、三日月宗近、一期一振、歌仙兼定、乱藤四郎），每块均包含 3 个阶段（10→20 / 20→30 / 30→35）。",
         "数据核查完毕：除修复个别录入错误外，当前数据已完全对齐游戏内开服版本。",
-        "数据详情内容请查看【刀剣乱舞ぱずぎり统计ver0.2-20261003.xlsx】、【2026-10-03_2010_convert-report.md】。"
+        "数据详情见当次源表与转换报告。"
       ]
     }
   },
@@ -3131,7 +3364,7 @@ var CHANGELOG_DATA = [
     date: "2026-10-01",
     items: {
       "新增": [
-        "录入表格新增阶段突破数据24条，详情见仓库2026-09-30diff-report。",
+        "录入表格新增阶段突破数据 24 条。",
         "合成查询页优化：显示直接配料和基础材料合计，合成物可点击看拆解，支持调数量，多选有合计。",
         "背包支持合成物：合成物库存参与缺口计算。",
         "页脚新增「更新日志」入口，点开可看各版本改动。",

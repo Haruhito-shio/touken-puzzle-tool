@@ -1,14 +1,14 @@
 /*
  * 刀剑乱舞材料规划工具 —— 公共游戏数据（由 convert-pazugiri.js 自动生成）
- * 来源：【自用12.05】刀剣乱舞ぱずぎり统计ver0.2-20261216.xlsx · 生成时间：2026-12-16
+ * 来源：刀剣乱舞ぱずぎり统计ver0.3-20261217.xlsx · 生成时间：2026-12-17
  * 材料显示规则：中日文一致只显示一个（水）；不一致显示 日文|中文（丸太|木材）
  * 小判是游戏货币：不进材料缺口，单独记录在 coinCosts / 材料.coin
  */
 
 window.GAME_DATA = {
-  "version": "0.2.12.16",
-  "generatedAt": "2026-12-16",
-  "source": "【自用12.05】刀剣乱舞ぱずぎり统计ver0.2-20261216.xlsx",
+  "version": "0.3.12.17",
+  "generatedAt": "2026-12-17",
+  "source": "刀剣乱舞ぱずぎり统计ver0.3-20261217.xlsx",
   "characters": [
     "太郎太刀",
     "次郎太刀",
@@ -113,14 +113,14 @@ window.GAME_DATA = {
       "zh": "鱼",
       "type": "base"
     },
-    "蚌": {
+    "珍珠贝": {
       "ja": "真珠貝",
-      "zh": "蚌",
+      "zh": "珍珠贝",
       "type": "base"
     },
-    "椿": {
+    "山茶花": {
       "ja": "椿",
-      "zh": "椿",
+      "zh": "山茶花",
       "type": "base"
     },
     "打火石": {
@@ -163,9 +163,9 @@ window.GAME_DATA = {
       "zh": "海带",
       "type": "base"
     },
-    "豪华的布": {
+    "华丽的布": {
       "ja": "豪華な布",
-      "zh": "豪华的布",
+      "zh": "华丽的布",
       "type": "base"
     },
     "虎皮": {
@@ -213,9 +213,9 @@ window.GAME_DATA = {
       "zh": "蘑菇",
       "type": "base"
     },
-    "木材": {
+    "原木": {
       "ja": "丸太",
-      "zh": "木材",
+      "zh": "原木",
       "type": "base"
     },
     "蓬松的毛": {
@@ -434,9 +434,9 @@ window.GAME_DATA = {
       "type": "crafted",
       "coin": 150
     },
-    "味增汤": {
+    "味噌汤": {
       "ja": "お味噌汁",
-      "zh": "味增汤",
+      "zh": "味噌汤",
       "type": "crafted",
       "coin": 150
     },
@@ -446,9 +446,9 @@ window.GAME_DATA = {
       "type": "crafted",
       "coin": 150
     },
-    "味增": {
+    "味噌": {
       "ja": "味噌",
-      "zh": "味增",
+      "zh": "味噌",
       "type": "crafted",
       "coin": 50
     },
@@ -458,9 +458,9 @@ window.GAME_DATA = {
       "type": "crafted",
       "coin": 150
     },
-    "面包": {
+    "豆沙包": {
       "ja": "あんぱん",
-      "zh": "面包",
+      "zh": "豆沙包",
       "type": "crafted",
       "coin": 10
     },
@@ -476,31 +476,11 @@ window.GAME_DATA = {
       "type": "crafted",
       "coin": 150
     },
-    "饭团": {
-      "ja": "おにぎり",
-      "zh": "饭团",
-      "type": "crafted"
-    },
-    "精进料理": {
-      "ja": "精進料理",
-      "zh": "精进料理",
-      "type": "crafted"
-    },
     "烹饪工具": {
       "ja": "お料理道具",
       "zh": "烹饪工具",
       "type": "crafted",
       "coin": 500
-    },
-    "旗帜": {
-      "ja": "旗",
-      "zh": "旗帜",
-      "type": "crafted"
-    },
-    "吸尘器": {
-      "ja": "掃除機",
-      "zh": "吸尘器",
-      "type": "crafted"
     },
     "香": {
       "ja": "お香",
@@ -508,21 +488,11 @@ window.GAME_DATA = {
       "type": "crafted",
       "coin": 150
     },
-    "最新式钓竿": {
-      "ja": "最新式釣竿",
-      "zh": "最新式钓竿",
-      "type": "crafted"
-    },
     "钓竿": {
       "ja": "釣竿",
       "zh": "钓竿",
       "type": "crafted",
       "coin": 50
-    },
-    "怀石料理": {
-      "ja": "懐石料理",
-      "zh": "怀石料理",
-      "type": "crafted"
     },
     "竹扫帚": {
       "ja": "竹ぼうき",
@@ -548,20 +518,100 @@ window.GAME_DATA = {
       "type": "crafted",
       "coin": 500
     },
-    "本膳料理": {
-      "ja": "本膳料理",
-      "zh": "本膳料理",
-      "type": "crafted"
-    },
     "珍宝匣": {
       "ja": "玉手箱",
       "zh": "珍宝匣",
-      "type": "crafted"
+      "type": "crafted",
+      "coin": 500
+    },
+    "吸尘器": {
+      "ja": "掃除機",
+      "zh": "吸尘器",
+      "type": "crafted",
+      "coin": 150
+    },
+    "多层便当": {
+      "ja": "重箱弁当",
+      "zh": "多层便当",
+      "type": "crafted",
+      "coin": 150
     },
     "酱油": {
       "ja": "醤油",
       "zh": "酱油",
-      "type": "crafted"
+      "type": "crafted",
+      "coin": 50
+    },
+    "本膳料理": {
+      "ja": "本膳料理",
+      "zh": "本膳料理",
+      "type": "crafted",
+      "coin": 500
+    },
+    "茶": {
+      "ja": "お茶",
+      "zh": "茶",
+      "type": "crafted",
+      "coin": 50
+    },
+    "茶泡饭": {
+      "ja": "お茶漬け",
+      "zh": "茶泡饭",
+      "type": "crafted",
+      "coin": 150
+    },
+    "精进料理": {
+      "ja": "精進料理",
+      "zh": "精进料理",
+      "type": "crafted",
+      "coin": 500
+    },
+    "旗帜": {
+      "ja": "旗",
+      "zh": "旗帜",
+      "type": "crafted",
+      "coin": 500
+    },
+    "最新式钓竿": {
+      "ja": "最新式釣竿",
+      "zh": "最新式钓竿",
+      "type": "crafted",
+      "coin": 500
+    },
+    "饭团": {
+      "ja": "おにぎり",
+      "zh": "饭团",
+      "type": "crafted",
+      "coin": 50
+    },
+    "怀石料理": {
+      "ja": "懐石料理",
+      "zh": "怀石料理",
+      "type": "crafted",
+      "coin": 500
+    },
+    "研钵": {
+      "ja": "乳鉢",
+      "zh": "研钵",
+      "type": "crafted",
+      "coin": 150
+    },
+    "斗笠": {
+      "ja": "笠",
+      "zh": "斗笠",
+      "type": "crafted",
+      "coin": 500
+    },
+    "锅": {
+      "ja": "鍋",
+      "zh": "锅",
+      "type": "crafted",
+      "coin": 150
+    },
+    "蓝色颜料": {
+      "ja": "蓝色颜料",
+      "zh": "蓝色颜料",
+      "type": "base"
     },
     "黄色颜料": {
       "ja": "黄色颜料",
@@ -572,17 +622,13 @@ window.GAME_DATA = {
       "ja": "红色颜料",
       "zh": "红色颜料",
       "type": "base"
-    },
-    "蓝色颜料": {
-      "ja": "蓝色颜料",
-      "zh": "蓝色颜料",
-      "type": "base"
     }
   },
   "breakthroughs": [
     {
       "sword": "太郎太刀",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -593,6 +639,7 @@ window.GAME_DATA = {
     {
       "sword": "太郎太刀",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -605,13 +652,14 @@ window.GAME_DATA = {
     {
       "sword": "太郎太刀",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
-        "黄色颜料": 1,
+        "蓝色颜料": 1,
         "茶碗": 2,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "大太刀的心得": 1
       }
@@ -619,13 +667,22 @@ window.GAME_DATA = {
     {
       "sword": "太郎太刀",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "蓝色颜料": 1,
+        "旗帜": 1,
+        "烹饪工具": 1,
+        "酱油": 1,
+        "精进料理": 1,
+        "大太刀的心得": 1
+      }
     },
     {
       "sword": "太郎太刀",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -636,11 +693,12 @@ window.GAME_DATA = {
     {
       "sword": "太郎太刀",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
-        "木材": 2,
+        "原木": 2,
         "大豆": 2,
         "打火石": 2
       }
@@ -648,13 +706,14 @@ window.GAME_DATA = {
     {
       "sword": "太郎太刀",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "黄色颜料": 1,
         "茶碗": 4,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "大太刀的心得": 1
       }
@@ -662,6 +721,7 @@ window.GAME_DATA = {
     {
       "sword": "太郎太刀",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -676,16 +736,18 @@ window.GAME_DATA = {
     {
       "sword": "次郎太刀",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "水": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "次郎太刀",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -698,13 +760,14 @@ window.GAME_DATA = {
     {
       "sword": "次郎太刀",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "红色颜料": 1,
         "双六": 2,
         "花札": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "大太刀的心得": 1
       }
@@ -712,13 +775,22 @@ window.GAME_DATA = {
     {
       "sword": "次郎太刀",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "红色颜料": 1,
+        "珍宝匣": 1,
+        "羽绒被": 1,
+        "酱油": 1,
+        "精进料理": 1,
+        "大太刀的心得": 1
+      }
     },
     {
       "sword": "石切丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -729,18 +801,20 @@ window.GAME_DATA = {
     {
       "sword": "石切丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
         "麦": 2,
-        "木材": 2,
+        "原木": 2,
         "树枝": 2
       }
     },
     {
       "sword": "石切丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -755,6 +829,7 @@ window.GAME_DATA = {
     {
       "sword": "石切丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -769,6 +844,7 @@ window.GAME_DATA = {
     {
       "sword": "萤丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -779,6 +855,7 @@ window.GAME_DATA = {
     {
       "sword": "萤丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -791,13 +868,14 @@ window.GAME_DATA = {
     {
       "sword": "萤丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "蓝色颜料": 1,
         "双六": 2,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "算盘": 2,
         "大太刀的心得": 1
       }
@@ -805,6 +883,7 @@ window.GAME_DATA = {
     {
       "sword": "萤丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -819,6 +898,7 @@ window.GAME_DATA = {
     {
       "sword": "三日月宗近",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -829,6 +909,7 @@ window.GAME_DATA = {
     {
       "sword": "三日月宗近",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -841,6 +922,7 @@ window.GAME_DATA = {
     {
       "sword": "三日月宗近",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -855,6 +937,7 @@ window.GAME_DATA = {
     {
       "sword": "三日月宗近",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -869,6 +952,7 @@ window.GAME_DATA = {
     {
       "sword": "三日月宗近",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -879,6 +963,7 @@ window.GAME_DATA = {
     {
       "sword": "三日月宗近",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -891,6 +976,7 @@ window.GAME_DATA = {
     {
       "sword": "三日月宗近",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -905,6 +991,7 @@ window.GAME_DATA = {
     {
       "sword": "三日月宗近",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -919,6 +1006,7 @@ window.GAME_DATA = {
     {
       "sword": "小狐丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -929,11 +1017,12 @@ window.GAME_DATA = {
     {
       "sword": "小狐丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
-        "木材": 2,
+        "原木": 2,
         "水": 4,
         "树枝": 2
       }
@@ -941,6 +1030,7 @@ window.GAME_DATA = {
     {
       "sword": "小狐丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -955,6 +1045,7 @@ window.GAME_DATA = {
     {
       "sword": "小狐丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -969,6 +1060,7 @@ window.GAME_DATA = {
     {
       "sword": "一期一振",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -979,6 +1071,7 @@ window.GAME_DATA = {
     {
       "sword": "一期一振",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -991,6 +1084,7 @@ window.GAME_DATA = {
     {
       "sword": "一期一振",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1005,13 +1099,22 @@ window.GAME_DATA = {
     {
       "sword": "一期一振",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "黄色颜料": 1,
+        "针与碗": 1,
+        "烹饪工具": 1,
+        "酱油": 1,
+        "怀石料理": 1,
+        "太刀的心得": 1
+      }
     },
     {
       "sword": "一期一振",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1022,18 +1125,20 @@ window.GAME_DATA = {
     {
       "sword": "一期一振",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
         "大豆": 4,
         "蓬松的毛": 2,
-        "木材": 4
+        "原木": 4
       }
     },
     {
       "sword": "一期一振",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1048,6 +1153,7 @@ window.GAME_DATA = {
     {
       "sword": "一期一振",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1062,6 +1168,7 @@ window.GAME_DATA = {
     {
       "sword": "烛台切光忠",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1072,6 +1179,7 @@ window.GAME_DATA = {
     {
       "sword": "烛台切光忠",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1084,6 +1192,7 @@ window.GAME_DATA = {
     {
       "sword": "烛台切光忠",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1098,6 +1207,7 @@ window.GAME_DATA = {
     {
       "sword": "烛台切光忠",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1112,21 +1222,23 @@ window.GAME_DATA = {
     {
       "sword": "大包平",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "大豆": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "大包平",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
-        "木材": 2,
+        "原木": 2,
         "水": 4,
         "花": 2
       }
@@ -1134,13 +1246,14 @@ window.GAME_DATA = {
     {
       "sword": "大包平",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "黄色颜料": 1,
         "书写道具": 2,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "太刀的心得": 1
       }
@@ -1148,6 +1261,7 @@ window.GAME_DATA = {
     {
       "sword": "大包平",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1162,6 +1276,7 @@ window.GAME_DATA = {
     {
       "sword": "莺丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1172,6 +1287,7 @@ window.GAME_DATA = {
     {
       "sword": "莺丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1184,13 +1300,14 @@ window.GAME_DATA = {
     {
       "sword": "莺丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "蓝色颜料": 1,
         "茶碗": 2,
         "围棋": 2,
-        "面包": 2,
+        "豆沙包": 2,
         "算盘": 2,
         "太刀的心得": 1
       }
@@ -1198,13 +1315,22 @@ window.GAME_DATA = {
     {
       "sword": "莺丸",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "蓝色颜料": 1,
+        "珍宝匣": 1,
+        "羽绒被": 1,
+        "酱油": 1,
+        "樱饼": 1,
+        "太刀的心得": 1
+      }
     },
     {
       "sword": "鹤丸国永",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1215,18 +1341,20 @@ window.GAME_DATA = {
     {
       "sword": "鹤丸国永",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
         "大豆": 2,
         "蓬松的毛": 4,
-        "木材": 4
+        "原木": 4
       }
     },
     {
       "sword": "鹤丸国永",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1241,6 +1369,7 @@ window.GAME_DATA = {
     {
       "sword": "鹤丸国永",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1255,6 +1384,7 @@ window.GAME_DATA = {
     {
       "sword": "狮子王",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1265,6 +1395,7 @@ window.GAME_DATA = {
     {
       "sword": "狮子王",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1277,13 +1408,14 @@ window.GAME_DATA = {
     {
       "sword": "狮子王",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "红色颜料": 1,
         "双六": 2,
         "花札": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "太刀的心得": 1
       }
@@ -1291,6 +1423,7 @@ window.GAME_DATA = {
     {
       "sword": "狮子王",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1305,21 +1438,23 @@ window.GAME_DATA = {
     {
       "sword": "江雪左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "大豆": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "江雪左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
-        "木材": 2,
+        "原木": 2,
         "大豆": 2,
         "打火石": 2
       }
@@ -1327,6 +1462,7 @@ window.GAME_DATA = {
     {
       "sword": "江雪左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1341,13 +1477,22 @@ window.GAME_DATA = {
     {
       "sword": "江雪左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "红色颜料": 1,
+        "珍宝匣": 1,
+        "烹饪工具": 1,
+        "饭团": 1,
+        "精进料理": 1,
+        "太刀的心得": 1
+      }
     },
     {
       "sword": "笹贯",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1358,6 +1503,7 @@ window.GAME_DATA = {
     {
       "sword": "笹贯",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1370,6 +1516,7 @@ window.GAME_DATA = {
     {
       "sword": "笹贯",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1384,6 +1531,7 @@ window.GAME_DATA = {
     {
       "sword": "笹贯",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1398,35 +1546,38 @@ window.GAME_DATA = {
     {
       "sword": "山伏国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "大豆": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "山伏国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
         "麦": 2,
-        "木材": 2,
+        "原木": 2,
         "树枝": 2
       }
     },
     {
       "sword": "山伏国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "红色颜料": 1,
         "书写道具": 2,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "太刀的心得": 1
       }
@@ -1434,39 +1585,50 @@ window.GAME_DATA = {
     {
       "sword": "山伏国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
-    },
-    {
-      "sword": "歌仙兼定",
-      "rarity": "普",
-      "fromStage": 10,
-      "toStage": 20,
       "needs": {
-        "水": 2,
-        "木材": 2
+        "红色颜料": 1,
+        "旗帜": 1,
+        "烹饪工具": 1,
+        "饭团": 1,
+        "精进料理": 1,
+        "太刀的心得": 1
       }
     },
     {
       "sword": "歌仙兼定",
       "rarity": "普",
+      "form": "戦装束",
+      "fromStage": 10,
+      "toStage": 20,
+      "needs": {
+        "水": 2,
+        "原木": 2
+      }
+    },
+    {
+      "sword": "歌仙兼定",
+      "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
         "叶子": 2,
-        "木材": 2,
+        "原木": 2,
         "麦": 4
       }
     },
     {
       "sword": "歌仙兼定",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
-        "红色颜料": 1,
+        "蓝色颜料": 1,
         "茶碗": 4,
         "花札": 2,
         "团子": 2,
@@ -1477,13 +1639,22 @@ window.GAME_DATA = {
     {
       "sword": "歌仙兼定",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "蓝色颜料": 1,
+        "旗帜": 1,
+        "烹饪工具": 1,
+        "饭团": 1,
+        "本膳料理": 1,
+        "打刀的心得": 1
+      }
     },
     {
       "sword": "歌仙兼定",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1494,6 +1665,7 @@ window.GAME_DATA = {
     {
       "sword": "歌仙兼定",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1506,6 +1678,7 @@ window.GAME_DATA = {
     {
       "sword": "歌仙兼定",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1520,6 +1693,7 @@ window.GAME_DATA = {
     {
       "sword": "歌仙兼定",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1534,6 +1708,7 @@ window.GAME_DATA = {
     {
       "sword": "宗三左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1544,6 +1719,7 @@ window.GAME_DATA = {
     {
       "sword": "宗三左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1556,10 +1732,11 @@ window.GAME_DATA = {
     {
       "sword": "宗三左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
-        "红色颜料": 1,
+        "蓝色颜料": 1,
         "茶碗": 4,
         "花札": 2,
         "团子": 2,
@@ -1570,13 +1747,22 @@ window.GAME_DATA = {
     {
       "sword": "宗三左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "蓝色颜料": 1,
+        "珍宝匣": 1,
+        "烹饪工具": 1,
+        "酱油": 1,
+        "本膳料理": 1,
+        "打刀的心得": 1
+      }
     },
     {
       "sword": "压切长谷部",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1587,6 +1773,7 @@ window.GAME_DATA = {
     {
       "sword": "压切长谷部",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1599,6 +1786,7 @@ window.GAME_DATA = {
     {
       "sword": "压切长谷部",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1613,6 +1801,7 @@ window.GAME_DATA = {
     {
       "sword": "压切长谷部",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1627,6 +1816,7 @@ window.GAME_DATA = {
     {
       "sword": "加州清光",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1637,6 +1827,7 @@ window.GAME_DATA = {
     {
       "sword": "加州清光",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1649,6 +1840,7 @@ window.GAME_DATA = {
     {
       "sword": "加州清光",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1663,6 +1855,7 @@ window.GAME_DATA = {
     {
       "sword": "加州清光",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1693,7 +1886,7 @@ window.GAME_DATA = {
       "toStage": 30,
       "needs": {
         "花蜜": 2,
-        "木材": 2,
+        "原木": 2,
         "叶子": 4,
         "麦": 6
       }
@@ -1731,16 +1924,18 @@ window.GAME_DATA = {
     {
       "sword": "大和守安定",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "水": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "大和守安定",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1753,6 +1948,7 @@ window.GAME_DATA = {
     {
       "sword": "大和守安定",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1767,6 +1963,7 @@ window.GAME_DATA = {
     {
       "sword": "大和守安定",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1781,6 +1978,7 @@ window.GAME_DATA = {
     {
       "sword": "和泉守兼定",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1791,6 +1989,7 @@ window.GAME_DATA = {
     {
       "sword": "和泉守兼定",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1803,6 +2002,7 @@ window.GAME_DATA = {
     {
       "sword": "和泉守兼定",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1817,6 +2017,7 @@ window.GAME_DATA = {
     {
       "sword": "和泉守兼定",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1831,6 +2032,7 @@ window.GAME_DATA = {
     {
       "sword": "陆奥守吉行",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1841,6 +2043,7 @@ window.GAME_DATA = {
     {
       "sword": "陆奥守吉行",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1853,6 +2056,7 @@ window.GAME_DATA = {
     {
       "sword": "陆奥守吉行",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1867,6 +2071,7 @@ window.GAME_DATA = {
     {
       "sword": "陆奥守吉行",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -1935,6 +2140,7 @@ window.GAME_DATA = {
     {
       "sword": "丰前江",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1945,6 +2151,7 @@ window.GAME_DATA = {
     {
       "sword": "丰前江",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -1957,6 +2164,7 @@ window.GAME_DATA = {
     {
       "sword": "丰前江",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -1971,13 +2179,22 @@ window.GAME_DATA = {
     {
       "sword": "丰前江",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "蓝色颜料": 1,
+        "针与碗": 1,
+        "最新式钓竿": 1,
+        "饭团": 1,
+        "本膳料理": 1,
+        "打刀的心得": 1
+      }
     },
     {
       "sword": "山姥切国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -1988,6 +2205,7 @@ window.GAME_DATA = {
     {
       "sword": "山姥切国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2000,6 +2218,7 @@ window.GAME_DATA = {
     {
       "sword": "山姥切国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -2014,6 +2233,7 @@ window.GAME_DATA = {
     {
       "sword": "山姥切国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -2044,7 +2264,7 @@ window.GAME_DATA = {
       "toStage": 30,
       "needs": {
         "叶子": 2,
-        "味增": 1,
+        "味噌": 1,
         "竹扫帚": 1,
         "茶碗": 1
       }
@@ -2055,7 +2275,14 @@ window.GAME_DATA = {
       "form": "掃滅の倶利伽羅龍",
       "fromStage": 30,
       "toStage": 35,
-      "needs": {}
+      "needs": {
+        "黄色颜料": 1,
+        "研钵": 2,
+        "围棋": 2,
+        "团子": 2,
+        "锄头": 2,
+        "打刀的心得": 1
+      }
     },
     {
       "sword": "大俱利伽罗",
@@ -2063,26 +2290,35 @@ window.GAME_DATA = {
       "form": "掃滅の倶利伽羅龍",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
-    },
-    {
-      "sword": "大俱利伽罗",
-      "rarity": "普",
-      "fromStage": 10,
-      "toStage": 20,
       "needs": {
-        "水": 2,
-        "木材": 2
+        "黄色颜料": 1,
+        "斗笠": 1,
+        "最新式钓竿": 1,
+        "酱油": 1,
+        "锅": 1,
+        "打刀的心得": 1
       }
     },
     {
       "sword": "大俱利伽罗",
       "rarity": "普",
+      "form": "戦装束",
+      "fromStage": 10,
+      "toStage": 20,
+      "needs": {
+        "水": 2,
+        "原木": 2
+      }
+    },
+    {
+      "sword": "大俱利伽罗",
+      "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
-        "木材": 2,
+        "原木": 2,
         "水": 4,
         "花": 2
       }
@@ -2090,13 +2326,14 @@ window.GAME_DATA = {
     {
       "sword": "大俱利伽罗",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "黄色颜料": 1,
         "书写道具": 2,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "打刀的心得": 1
       }
@@ -2104,6 +2341,7 @@ window.GAME_DATA = {
     {
       "sword": "大俱利伽罗",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -2118,16 +2356,18 @@ window.GAME_DATA = {
     {
       "sword": "同田贯正国",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "大豆": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "同田贯正国",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2140,6 +2380,7 @@ window.GAME_DATA = {
     {
       "sword": "同田贯正国",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -2154,6 +2395,7 @@ window.GAME_DATA = {
     {
       "sword": "同田贯正国",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -2168,16 +2410,18 @@ window.GAME_DATA = {
     {
       "sword": "蜂须贺虎彻",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "大豆": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "蜂须贺虎彻",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2190,6 +2434,7 @@ window.GAME_DATA = {
     {
       "sword": "蜂须贺虎彻",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -2204,9 +2449,17 @@ window.GAME_DATA = {
     {
       "sword": "蜂须贺虎彻",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "红色颜料": 1,
+        "珍宝匣": 1,
+        "烹饪工具": 1,
+        "酱油": 1,
+        "怀石料理": 1,
+        "打刀的心得": 1
+      }
     },
     {
       "sword": "蜂须贺虎彻",
@@ -2265,16 +2518,18 @@ window.GAME_DATA = {
     {
       "sword": "鸣狐",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "大豆": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "鸣狐",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2287,13 +2542,14 @@ window.GAME_DATA = {
     {
       "sword": "鸣狐",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "红色颜料": 1,
         "双六": 2,
         "花札": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "打刀的心得": 1
       }
@@ -2301,23 +2557,33 @@ window.GAME_DATA = {
     {
       "sword": "鸣狐",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
-    },
-    {
-      "sword": "山姥切长义",
-      "rarity": "普",
-      "fromStage": 10,
-      "toStage": 20,
       "needs": {
-        "大豆": 2,
-        "木材": 2
+        "红色颜料": 1,
+        "珍宝匣": 1,
+        "羽绒被": 1,
+        "钓竿": 1,
+        "樱饼": 1,
+        "打刀的心得": 1
       }
     },
     {
       "sword": "山姥切长义",
       "rarity": "普",
+      "form": "戦装束",
+      "fromStage": 10,
+      "toStage": 20,
+      "needs": {
+        "大豆": 2,
+        "原木": 2
+      }
+    },
+    {
+      "sword": "山姥切长义",
+      "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2330,6 +2596,7 @@ window.GAME_DATA = {
     {
       "sword": "山姥切长义",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -2344,6 +2611,7 @@ window.GAME_DATA = {
     {
       "sword": "山姥切长义",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -2358,6 +2626,7 @@ window.GAME_DATA = {
     {
       "sword": "笑面青江",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -2368,6 +2637,7 @@ window.GAME_DATA = {
     {
       "sword": "笑面青江",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2380,6 +2650,7 @@ window.GAME_DATA = {
     {
       "sword": "笑面青江",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -2394,6 +2665,7 @@ window.GAME_DATA = {
     {
       "sword": "笑面青江",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -2408,6 +2680,7 @@ window.GAME_DATA = {
     {
       "sword": "鲶尾藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -2418,6 +2691,7 @@ window.GAME_DATA = {
     {
       "sword": "鲶尾藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2430,6 +2704,7 @@ window.GAME_DATA = {
     {
       "sword": "鲶尾藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -2444,6 +2719,7 @@ window.GAME_DATA = {
     {
       "sword": "鲶尾藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -2458,20 +2734,22 @@ window.GAME_DATA = {
     {
       "sword": "骨喰藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "水": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "骨喰藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
-        "木材": 2,
+        "原木": 2,
         "花蜜": 2,
         "大豆": 2,
         "打火石": 2
@@ -2480,13 +2758,14 @@ window.GAME_DATA = {
     {
       "sword": "骨喰藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "黄色颜料": 1,
         "茶碗": 2,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "胁差的心得": 1
       }
@@ -2494,14 +2773,22 @@ window.GAME_DATA = {
     {
       "sword": "骨喰藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "黄色颜料": 1,
+        "珍宝匣": 1,
+        "最新式钓竿": 1,
+        "酱油": 1,
+        "樱饼": 1,
+        "胁差的心得": 1
+      }
     },
     {
       "sword": "骨喰藤四郎",
       "rarity": "彩",
-      "form": "记忆中的記憶の中の潮騒",
+      "form": "記憶の中の潮騒",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -2512,7 +2799,7 @@ window.GAME_DATA = {
     {
       "sword": "骨喰藤四郎",
       "rarity": "彩",
-      "form": "记忆中的記憶の中の潮騒",
+      "form": "記憶の中の潮騒",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2525,14 +2812,14 @@ window.GAME_DATA = {
     {
       "sword": "骨喰藤四郎",
       "rarity": "彩",
-      "form": "记忆中的記憶の中の潮騒",
+      "form": "記憶の中の潮騒",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "蓝色颜料": 1,
         "茶碗": 2,
         "围棋": 2,
-        "面包": 2,
+        "豆沙包": 2,
         "算盘": 2,
         "胁差的心得": 1
       }
@@ -2540,14 +2827,22 @@ window.GAME_DATA = {
     {
       "sword": "骨喰藤四郎",
       "rarity": "彩",
-      "form": "记忆中的記憶の中の潮騒",
+      "form": "記憶の中の潮騒",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "蓝色颜料": 1,
+        "珍宝匣": 1,
+        "最新式钓竿": 1,
+        "钓竿": 1,
+        "本膳料理": 1,
+        "胁差的心得": 1
+      }
     },
     {
       "sword": "堀川国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -2558,18 +2853,20 @@ window.GAME_DATA = {
     {
       "sword": "堀川国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
         "蓬松的毛": 4,
-        "木材": 2,
+        "原木": 2,
         "树枝": 2
       }
     },
     {
       "sword": "堀川国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -2584,6 +2881,7 @@ window.GAME_DATA = {
     {
       "sword": "堀川国广",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -2598,6 +2896,7 @@ window.GAME_DATA = {
     {
       "sword": "乱藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -2608,6 +2907,7 @@ window.GAME_DATA = {
     {
       "sword": "乱藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2620,13 +2920,14 @@ window.GAME_DATA = {
     {
       "sword": "乱藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "黄色颜料": 1,
         "双六": 2,
         "花札": 2,
-        "面包": 2,
+        "豆沙包": 2,
         "算盘": 2,
         "短刀的心得": 1
       }
@@ -2634,23 +2935,33 @@ window.GAME_DATA = {
     {
       "sword": "乱藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
-    },
-    {
-      "sword": "乱藤四郎",
-      "rarity": "彩",
-      "fromStage": 10,
-      "toStage": 20,
       "needs": {
-        "蛋": 1,
-        "木材": 1
+        "黄色颜料": 1,
+        "珍宝匣": 1,
+        "羽绒被": 1,
+        "酱油": 1,
+        "樱饼": 1,
+        "短刀的心得": 1
       }
     },
     {
       "sword": "乱藤四郎",
       "rarity": "彩",
+      "form": "戦装束",
+      "fromStage": 10,
+      "toStage": 20,
+      "needs": {
+        "蛋": 1,
+        "原木": 1
+      }
+    },
+    {
+      "sword": "乱藤四郎",
+      "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2663,13 +2974,14 @@ window.GAME_DATA = {
     {
       "sword": "乱藤四郎",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "红色颜料": 1,
         "双六": 2,
         "花札": 2,
-        "面包": 2,
+        "豆沙包": 2,
         "锄头": 4,
         "短刀的心得": 1
       }
@@ -2677,6 +2989,7 @@ window.GAME_DATA = {
     {
       "sword": "乱藤四郎",
       "rarity": "彩",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -2691,6 +3004,7 @@ window.GAME_DATA = {
     {
       "sword": "小夜左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -2701,6 +3015,7 @@ window.GAME_DATA = {
     {
       "sword": "小夜左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2713,6 +3028,7 @@ window.GAME_DATA = {
     {
       "sword": "小夜左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -2727,6 +3043,7 @@ window.GAME_DATA = {
     {
       "sword": "小夜左文字",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -2741,16 +3058,18 @@ window.GAME_DATA = {
     {
       "sword": "爱染国俊",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "水": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "爱染国俊",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2763,13 +3082,14 @@ window.GAME_DATA = {
     {
       "sword": "爱染国俊",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "黄色颜料": 1,
         "双六": 2,
         "花札": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "短刀的心得": 1
       }
@@ -2777,13 +3097,22 @@ window.GAME_DATA = {
     {
       "sword": "爱染国俊",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "黄色颜料": 1,
+        "旗帜": 1,
+        "羽绒被": 1,
+        "钓竿": 1,
+        "怀石料理": 1,
+        "短刀的心得": 1
+      }
     },
     {
       "sword": "今剑",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -2794,6 +3123,7 @@ window.GAME_DATA = {
     {
       "sword": "今剑",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2806,13 +3136,14 @@ window.GAME_DATA = {
     {
       "sword": "今剑",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "黄色颜料": 1,
         "双六": 2,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "短刀的心得": 1
       }
@@ -2820,9 +3151,17 @@ window.GAME_DATA = {
     {
       "sword": "今剑",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "黄色颜料": 1,
+        "针与碗": 1,
+        "最新式钓竿": 1,
+        "饭团": 1,
+        "樱饼": 1,
+        "短刀的心得": 1
+      }
     },
     {
       "sword": "今剑",
@@ -2843,7 +3182,7 @@ window.GAME_DATA = {
       "toStage": 30,
       "needs": {
         "花蜜": 2,
-        "木材": 2,
+        "原木": 2,
         "水": 2,
         "花": 6
       }
@@ -2858,7 +3197,7 @@ window.GAME_DATA = {
         "红色颜料": 1,
         "双六": 2,
         "花札": 2,
-        "面包": 2,
+        "豆沙包": 2,
         "锄头": 4,
         "短刀的心得": 1
       }
@@ -2881,6 +3220,7 @@ window.GAME_DATA = {
     {
       "sword": "平野藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -2891,6 +3231,7 @@ window.GAME_DATA = {
     {
       "sword": "平野藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2903,13 +3244,14 @@ window.GAME_DATA = {
     {
       "sword": "平野藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "蓝色颜料": 1,
         "书写道具": 2,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "算盘": 2,
         "短刀的心得": 1
       }
@@ -2917,13 +3259,22 @@ window.GAME_DATA = {
     {
       "sword": "平野藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "蓝色颜料": 1,
+        "针与碗": 1,
+        "羽绒被": 1,
+        "酱油": 1,
+        "樱饼": 1,
+        "短刀的心得": 1
+      }
     },
     {
       "sword": "厚藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -2934,11 +3285,12 @@ window.GAME_DATA = {
     {
       "sword": "厚藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
-        "木材": 2,
+        "原木": 2,
         "叶子": 2,
         "麦": 4
       }
@@ -2946,6 +3298,7 @@ window.GAME_DATA = {
     {
       "sword": "厚藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -2960,23 +3313,33 @@ window.GAME_DATA = {
     {
       "sword": "厚藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
-    },
-    {
-      "sword": "前田藤四郎",
-      "rarity": "普",
-      "fromStage": 10,
-      "toStage": 20,
       "needs": {
-        "大豆": 2,
-        "木材": 2
+        "黄色颜料": 1,
+        "旗帜": 1,
+        "最新式钓竿": 1,
+        "饭团": 1,
+        "本膳料理": 1,
+        "短刀的心得": 1
       }
     },
     {
       "sword": "前田藤四郎",
       "rarity": "普",
+      "form": "戦装束",
+      "fromStage": 10,
+      "toStage": 20,
+      "needs": {
+        "大豆": 2,
+        "原木": 2
+      }
+    },
+    {
+      "sword": "前田藤四郎",
+      "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -2989,13 +3352,14 @@ window.GAME_DATA = {
     {
       "sword": "前田藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "红色颜料": 1,
         "书写道具": 2,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "算盘": 2,
         "短刀的心得": 1
       }
@@ -3003,13 +3367,22 @@ window.GAME_DATA = {
     {
       "sword": "前田藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "红色颜料": 1,
+        "珍宝匣": 1,
+        "羽绒被": 1,
+        "酱油": 1,
+        "精进料理": 1,
+        "短刀的心得": 1
+      }
     },
     {
       "sword": "秋田藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -3020,6 +3393,7 @@ window.GAME_DATA = {
     {
       "sword": "秋田藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -3032,13 +3406,14 @@ window.GAME_DATA = {
     {
       "sword": "秋田藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "蓝色颜料": 1,
         "双六": 2,
         "花札": 2,
-        "面包": 2,
+        "豆沙包": 2,
         "算盘": 2,
         "短刀的心得": 1
       }
@@ -3046,28 +3421,38 @@ window.GAME_DATA = {
     {
       "sword": "秋田藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
-    },
-    {
-      "sword": "五虎退",
-      "rarity": "普",
-      "fromStage": 10,
-      "toStage": 20,
       "needs": {
-        "水": 2,
-        "木材": 2
+        "蓝色颜料": 1,
+        "针与碗": 1,
+        "羽绒被": 1,
+        "饭团": 1,
+        "樱饼": 1,
+        "短刀的心得": 1
       }
     },
     {
       "sword": "五虎退",
       "rarity": "普",
+      "form": "戦装束",
+      "fromStage": 10,
+      "toStage": 20,
+      "needs": {
+        "水": 2,
+        "原木": 2
+      }
+    },
+    {
+      "sword": "五虎退",
+      "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
-        "木材": 2,
+        "原木": 2,
         "水": 4,
         "树枝": 2
       }
@@ -3075,6 +3460,7 @@ window.GAME_DATA = {
     {
       "sword": "五虎退",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -3089,9 +3475,17 @@ window.GAME_DATA = {
     {
       "sword": "五虎退",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "红色颜料": 1,
+        "针与碗": 1,
+        "羽绒被": 1,
+        "饭团": 1,
+        "樱饼": 1,
+        "短刀的心得": 1
+      }
     },
     {
       "sword": "五虎退",
@@ -3128,6 +3522,7 @@ window.GAME_DATA = {
     {
       "sword": "药研藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -3138,11 +3533,12 @@ window.GAME_DATA = {
     {
       "sword": "药研藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
-        "木材": 2,
+        "原木": 2,
         "蓬松的毛": 2,
         "树枝": 2
       }
@@ -3150,6 +3546,7 @@ window.GAME_DATA = {
     {
       "sword": "药研藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -3164,6 +3561,7 @@ window.GAME_DATA = {
     {
       "sword": "药研藤四郎",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -3209,7 +3607,7 @@ window.GAME_DATA = {
         "黄色颜料": 1,
         "茶碗": 2,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "算盘": 2,
         "短刀的心得": 2
       }
@@ -3232,16 +3630,18 @@ window.GAME_DATA = {
     {
       "sword": "京极正宗",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "水": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "京极正宗",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -3254,13 +3654,14 @@ window.GAME_DATA = {
     {
       "sword": "京极正宗",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "黄色颜料": 1,
         "茶碗": 2,
         "花札": 2,
-        "面包": 2,
+        "豆沙包": 2,
         "算盘": 2,
         "短刀的心得": 1
       }
@@ -3268,6 +3669,7 @@ window.GAME_DATA = {
     {
       "sword": "京极正宗",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -3282,6 +3684,7 @@ window.GAME_DATA = {
     {
       "sword": "御手杵",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -3292,6 +3695,7 @@ window.GAME_DATA = {
     {
       "sword": "御手杵",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
@@ -3304,13 +3708,14 @@ window.GAME_DATA = {
     {
       "sword": "御手杵",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
         "蓝色颜料": 1,
         "双六": 2,
         "围棋": 2,
-        "味增汤": 2,
+        "味噌汤": 2,
         "锄头": 2,
         "枪的心得": 1
       }
@@ -3318,13 +3723,22 @@ window.GAME_DATA = {
     {
       "sword": "御手杵",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "蓝色颜料": 1,
+        "旗帜": 1,
+        "最新式钓竿": 1,
+        "饭团": 1,
+        "本膳料理": 1,
+        "枪的心得": 1
+      }
     },
     {
       "sword": "蜻蛉切",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
@@ -3335,18 +3749,20 @@ window.GAME_DATA = {
     {
       "sword": "蜻蛉切",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
         "大豆": 2,
         "蓬松的毛": 4,
-        "木材": 4
+        "原木": 4
       }
     },
     {
       "sword": "蜻蛉切",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -3361,6 +3777,7 @@ window.GAME_DATA = {
     {
       "sword": "蜻蛉切",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
       "needs": {
@@ -3375,21 +3792,23 @@ window.GAME_DATA = {
     {
       "sword": "岩融",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 10,
       "toStage": 20,
       "needs": {
         "水": 2,
-        "木材": 2
+        "原木": 2
       }
     },
     {
       "sword": "岩融",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 20,
       "toStage": 30,
       "needs": {
         "花蜜": 2,
-        "木材": 2,
+        "原木": 2,
         "蓬松的毛": 2,
         "树枝": 2
       }
@@ -3397,6 +3816,7 @@ window.GAME_DATA = {
     {
       "sword": "岩融",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 30,
       "toStage": 35,
       "needs": {
@@ -3411,9 +3831,17 @@ window.GAME_DATA = {
     {
       "sword": "岩融",
       "rarity": "普",
+      "form": "戦装束",
       "fromStage": 35,
       "toStage": 40,
-      "needs": {}
+      "needs": {
+        "蓝色颜料": 1,
+        "针与碗": 1,
+        "最新式钓竿": 1,
+        "饭团": 1,
+        "精进料理": 1,
+        "薙刀的心得": 1
+      }
     }
   ],
   "recipes": [
@@ -3434,7 +3862,7 @@ window.GAME_DATA = {
     },
     {
       "product": "围棋",
-      "ingredient": "木材",
+      "ingredient": "原木",
       "quantity": 1
     },
     {
@@ -3489,7 +3917,7 @@ window.GAME_DATA = {
     },
     {
       "product": "算盘",
-      "ingredient": "木材",
+      "ingredient": "原木",
       "quantity": 1
     },
     {
@@ -3554,7 +3982,7 @@ window.GAME_DATA = {
     },
     {
       "product": "锄头",
-      "ingredient": "木材",
+      "ingredient": "原木",
       "quantity": 5
     },
     {
@@ -3599,7 +4027,7 @@ window.GAME_DATA = {
     },
     {
       "product": "锤子",
-      "ingredient": "木材",
+      "ingredient": "原木",
       "quantity": 1
     },
     {
@@ -3614,7 +4042,7 @@ window.GAME_DATA = {
     },
     {
       "product": "纸",
-      "ingredient": "木材",
+      "ingredient": "原木",
       "quantity": 1
     },
     {
@@ -3649,7 +4077,7 @@ window.GAME_DATA = {
     },
     {
       "product": "臼与杵",
-      "ingredient": "木材",
+      "ingredient": "原木",
       "quantity": 2
     },
     {
@@ -3748,22 +4176,22 @@ window.GAME_DATA = {
       "quantity": 1
     },
     {
-      "product": "味增汤",
-      "ingredient": "味增",
+      "product": "味噌汤",
+      "ingredient": "味噌",
       "quantity": 2
     },
     {
-      "product": "味增汤",
+      "product": "味噌汤",
       "ingredient": "叶子",
       "quantity": 1
     },
     {
-      "product": "味增汤",
+      "product": "味噌汤",
       "ingredient": "水",
       "quantity": 1
     },
     {
-      "product": "味增汤",
+      "product": "味噌汤",
       "ingredient": "海带",
       "quantity": 1
     },
@@ -3783,17 +4211,17 @@ window.GAME_DATA = {
       "quantity": 12
     },
     {
-      "product": "味增",
+      "product": "味噌",
       "ingredient": "大米",
       "quantity": 1
     },
     {
-      "product": "味增",
+      "product": "味噌",
       "ingredient": "大豆",
       "quantity": 1
     },
     {
-      "product": "味增",
+      "product": "味噌",
       "ingredient": "盐",
       "quantity": 1
     },
@@ -3809,26 +4237,26 @@ window.GAME_DATA = {
     },
     {
       "product": "胁差的心得",
-      "ingredient": "蚌",
+      "ingredient": "珍珠贝",
       "quantity": 4
     },
     {
-      "product": "面包",
+      "product": "豆沙包",
       "ingredient": "麦",
       "quantity": 3
     },
     {
-      "product": "面包",
+      "product": "豆沙包",
       "ingredient": "蛋",
       "quantity": 1
     },
     {
-      "product": "面包",
+      "product": "豆沙包",
       "ingredient": "大豆",
       "quantity": 1
     },
     {
-      "product": "面包",
+      "product": "豆沙包",
       "ingredient": "花蜜",
       "quantity": 1
     },
@@ -3890,7 +4318,7 @@ window.GAME_DATA = {
     {
       "product": "烹饪工具",
       "ingredient": "螺丝",
-      "quantity": 2
+      "quantity": 3
     },
     {
       "product": "香",
@@ -3994,8 +4422,278 @@ window.GAME_DATA = {
     },
     {
       "product": "针与碗",
-      "ingredient": "豪华的布",
+      "ingredient": "华丽的布",
       "quantity": 1
+    },
+    {
+      "product": "珍宝匣",
+      "ingredient": "珍珠贝",
+      "quantity": 1
+    },
+    {
+      "product": "珍宝匣",
+      "ingredient": "珊瑚",
+      "quantity": 1
+    },
+    {
+      "product": "珍宝匣",
+      "ingredient": "蟹钳",
+      "quantity": 1
+    },
+    {
+      "product": "珍宝匣",
+      "ingredient": "结实的木材",
+      "quantity": 1
+    },
+    {
+      "product": "吸尘器",
+      "ingredient": "竹扫帚",
+      "quantity": 5
+    },
+    {
+      "product": "吸尘器",
+      "ingredient": "锤子",
+      "quantity": 1
+    },
+    {
+      "product": "吸尘器",
+      "ingredient": "螺丝",
+      "quantity": 5
+    },
+    {
+      "product": "吸尘器",
+      "ingredient": "油",
+      "quantity": 3
+    },
+    {
+      "product": "多层便当",
+      "ingredient": "鱼",
+      "quantity": 1
+    },
+    {
+      "product": "多层便当",
+      "ingredient": "带骨肉",
+      "quantity": 1
+    },
+    {
+      "product": "多层便当",
+      "ingredient": "酱油",
+      "quantity": 2
+    },
+    {
+      "product": "多层便当",
+      "ingredient": "大米",
+      "quantity": 2
+    },
+    {
+      "product": "酱油",
+      "ingredient": "大豆",
+      "quantity": 5
+    },
+    {
+      "product": "酱油",
+      "ingredient": "大米",
+      "quantity": 1
+    },
+    {
+      "product": "酱油",
+      "ingredient": "麦",
+      "quantity": 5
+    },
+    {
+      "product": "本膳料理",
+      "ingredient": "味噌汤",
+      "quantity": 4
+    },
+    {
+      "product": "本膳料理",
+      "ingredient": "多层便当",
+      "quantity": 2
+    },
+    {
+      "product": "本膳料理",
+      "ingredient": "带骨肉",
+      "quantity": 2
+    },
+    {
+      "product": "本膳料理",
+      "ingredient": "大米",
+      "quantity": 1
+    },
+    {
+      "product": "茶",
+      "ingredient": "水",
+      "quantity": 4
+    },
+    {
+      "product": "茶",
+      "ingredient": "叶子",
+      "quantity": 2
+    },
+    {
+      "product": "茶泡饭",
+      "ingredient": "大米",
+      "quantity": 5
+    },
+    {
+      "product": "茶泡饭",
+      "ingredient": "茶",
+      "quantity": 2
+    },
+    {
+      "product": "茶泡饭",
+      "ingredient": "盐",
+      "quantity": 2
+    },
+    {
+      "product": "茶泡饭",
+      "ingredient": "海带",
+      "quantity": 3
+    },
+    {
+      "product": "精进料理",
+      "ingredient": "味噌汤",
+      "quantity": 5
+    },
+    {
+      "product": "精进料理",
+      "ingredient": "茶泡饭",
+      "quantity": 1
+    },
+    {
+      "product": "精进料理",
+      "ingredient": "双色荻饼",
+      "quantity": 2
+    },
+    {
+      "product": "精进料理",
+      "ingredient": "海带",
+      "quantity": 1
+    },
+    {
+      "product": "旗帜",
+      "ingredient": "树枝",
+      "quantity": 2
+    },
+    {
+      "product": "旗帜",
+      "ingredient": "手旗",
+      "quantity": 1
+    },
+    {
+      "product": "旗帜",
+      "ingredient": "虎皮",
+      "quantity": 1
+    },
+    {
+      "product": "旗帜",
+      "ingredient": "华丽的布",
+      "quantity": 1
+    },
+    {
+      "product": "最新式钓竿",
+      "ingredient": "计算器",
+      "quantity": 2
+    },
+    {
+      "product": "最新式钓竿",
+      "ingredient": "螺丝",
+      "quantity": 3
+    },
+    {
+      "product": "最新式钓竿",
+      "ingredient": "虎皮",
+      "quantity": 2
+    },
+    {
+      "product": "最新式钓竿",
+      "ingredient": "兽爪",
+      "quantity": 5
+    },
+    {
+      "product": "饭团",
+      "ingredient": "大米",
+      "quantity": 3
+    },
+    {
+      "product": "饭团",
+      "ingredient": "水",
+      "quantity": 2
+    },
+    {
+      "product": "饭团",
+      "ingredient": "鱼",
+      "quantity": 1
+    },
+    {
+      "product": "饭团",
+      "ingredient": "盐",
+      "quantity": 1
+    },
+    {
+      "product": "怀石料理",
+      "ingredient": "味噌汤",
+      "quantity": 5
+    },
+    {
+      "product": "怀石料理",
+      "ingredient": "多层便当",
+      "quantity": 1
+    },
+    {
+      "product": "怀石料理",
+      "ingredient": "团子",
+      "quantity": 1
+    },
+    {
+      "product": "怀石料理",
+      "ingredient": "天妇罗",
+      "quantity": 1
+    },
+    {
+      "product": "研钵",
+      "ingredient": "碗",
+      "quantity": 2
+    },
+    {
+      "product": "研钵",
+      "ingredient": "御影石",
+      "quantity": 1
+    },
+    {
+      "product": "斗笠",
+      "ingredient": "雪球",
+      "quantity": 3
+    },
+    {
+      "product": "斗笠",
+      "ingredient": "发绳",
+      "quantity": 1
+    },
+    {
+      "product": "斗笠",
+      "ingredient": "结实的木材",
+      "quantity": 2
+    },
+    {
+      "product": "锅",
+      "ingredient": "酱油",
+      "quantity": 3
+    },
+    {
+      "product": "锅",
+      "ingredient": "茶泡饭",
+      "quantity": 2
+    },
+    {
+      "product": "锅",
+      "ingredient": "萝卜",
+      "quantity": 3
+    },
+    {
+      "product": "锅",
+      "ingredient": "蘑菇",
+      "quantity": 5
     }
   ],
   "coinCosts": {
@@ -4020,11 +4718,11 @@ window.GAME_DATA = {
     "天妇罗": 50,
     "枪的心得": 150,
     "双六": 150,
-    "味增汤": 150,
+    "味噌汤": 150,
     "短刀的心得": 150,
-    "味增": 50,
+    "味噌": 50,
     "胁差的心得": 150,
-    "面包": 10,
+    "豆沙包": 10,
     "年糕": 50,
     "计算器": 150,
     "烹饪工具": 500,
@@ -4033,7 +4731,22 @@ window.GAME_DATA = {
     "竹扫帚": 50,
     "樱饼": 50,
     "羽绒被": 500,
-    "针与碗": 500
+    "针与碗": 500,
+    "珍宝匣": 500,
+    "吸尘器": 150,
+    "多层便当": 150,
+    "酱油": 50,
+    "本膳料理": 500,
+    "茶": 50,
+    "茶泡饭": 150,
+    "精进料理": 500,
+    "旗帜": 500,
+    "最新式钓竿": 500,
+    "饭团": 50,
+    "怀石料理": 500,
+    "研钵": 150,
+    "斗笠": 500,
+    "锅": 150
   },
   "stages": [
     {
@@ -4099,7 +4812,7 @@ window.GAME_DATA = {
       "stage": "1-7",
       "materials": [
         "麦",
-        "木材",
+        "原木",
         "叶子"
       ]
     },
@@ -4131,7 +4844,7 @@ window.GAME_DATA = {
       "stage": "2-25",
       "materials": [
         "花",
-        "木材",
+        "原木",
         "树枝"
       ]
     },
@@ -4172,7 +4885,7 @@ window.GAME_DATA = {
       "stage": "2-16",
       "materials": [
         "打火石",
-        "木材",
+        "原木",
         "树枝",
         "骰子"
       ]
@@ -4225,7 +4938,7 @@ window.GAME_DATA = {
     {
       "stage": "3-12",
       "materials": [
-        "木材",
+        "原木",
         "手旗",
         "树枝",
         "粘土"
@@ -4261,7 +4974,7 @@ window.GAME_DATA = {
     {
       "stage": "3-9",
       "materials": [
-        "蚌",
+        "珍珠贝",
         "大豆",
         "麦",
         "手旗"
@@ -4299,7 +5012,7 @@ window.GAME_DATA = {
       "materials": [
         "虎皮",
         "麦",
-        "木材",
+        "原木",
         "蓬松的毛",
         "兽牙"
       ]
@@ -4310,7 +5023,7 @@ window.GAME_DATA = {
         "大豆",
         "带骨肉",
         "蛋",
-        "木材",
+        "原木",
         "蓬松的毛"
       ]
     },
@@ -4327,7 +5040,7 @@ window.GAME_DATA = {
     {
       "stage": "3-2",
       "materials": [
-        "蚌",
+        "珍珠贝",
         "大米",
         "海带",
         "水",
@@ -4357,7 +5070,7 @@ window.GAME_DATA = {
     {
       "stage": "3-4",
       "materials": [
-        "蚌",
+        "珍珠贝",
         "螺丝",
         "铁",
         "油",
@@ -4369,7 +5082,7 @@ window.GAME_DATA = {
       "materials": [
         "打火石",
         "大豆",
-        "豪华的布",
+        "华丽的布",
         "鳞片",
         "羽衣"
       ]
@@ -4397,9 +5110,9 @@ window.GAME_DATA = {
     {
       "stage": "4-28",
       "materials": [
-        "椿",
+        "山茶花",
         "蜡烛",
-        "木材",
+        "原木",
         "树枝",
         "桃子"
       ]
@@ -4409,7 +5122,7 @@ window.GAME_DATA = {
       "materials": [
         "大豆",
         "发绳",
-        "豪华的布",
+        "华丽的布",
         "蜡烛",
         "御影石"
       ]
@@ -4427,7 +5140,7 @@ window.GAME_DATA = {
     {
       "stage": "3-17",
       "materials": [
-        "蚌",
+        "珍珠贝",
         "大豆",
         "海带",
         "珊瑚",
@@ -4449,7 +5162,7 @@ window.GAME_DATA = {
     {
       "stage": "3-7",
       "materials": [
-        "蚌",
+        "珍珠贝",
         "大米",
         "花",
         "桃子",
@@ -4463,7 +5176,7 @@ window.GAME_DATA = {
         "打火石",
         "带骨肉",
         "蘑菇",
-        "木材",
+        "原木",
         "树枝",
         "铁"
       ]
@@ -4472,7 +5185,7 @@ window.GAME_DATA = {
       "stage": "4-13",
       "materials": [
         "结实的木材",
-        "木材",
+        "原木",
         "树枝",
         "雪球",
         "叶子",
@@ -4505,7 +5218,7 @@ window.GAME_DATA = {
       "stage": "4-41",
       "materials": [
         "打火石",
-        "豪华的布",
+        "华丽的布",
         "虎皮",
         "鳞片",
         "水",
@@ -4562,8 +5275,8 @@ window.GAME_DATA = {
     "蜻蛉切": "qlq qinglingqie",
     "岩融": "yr yanrong",
     "鱼": "y yu",
-    "蚌": "b bang",
-    "椿": "c chun",
+    "珍珠贝": "zzb zhenzhubei",
+    "山茶花": "sch shanchahua",
     "打火石": "dhs dahuoshi",
     "大豆": "dd dadou",
     "大米": "dm dami",
@@ -4572,7 +5285,7 @@ window.GAME_DATA = {
     "发绳": "fs fasheng",
     "鬼的角": "gdj guidejiao",
     "海带": "hd haidai",
-    "豪华的布": "hhdb haohuadebu",
+    "华丽的布": "hldb hualidebu",
     "虎皮": "hp hupi",
     "花": "h hua",
     "结实的木材": "jsdmc jieshidemucai",
@@ -4582,7 +5295,7 @@ window.GAME_DATA = {
     "螺丝": "ls luosi",
     "麦": "m mai",
     "蘑菇": "mg mogu",
-    "木材": "mc mucai",
+    "原木": "ym yuanmu",
     "蓬松的毛": "psdm pengsongdemao",
     "珊瑚": "sh shanhu",
     "手旗": "sq shouqi",
@@ -4622,31 +5335,37 @@ window.GAME_DATA = {
     "天妇罗": "tfl tianfuluo",
     "枪的心得": "qdxd qiangdexinde",
     "双六": "sl shuangliu",
-    "味增汤": "wzt weizengtang",
+    "味噌汤": "wct weicengtang",
     "短刀的心得": "dddxd duandaodexinde",
-    "味增": "wz weizeng",
+    "味噌": "wc weiceng",
     "胁差的心得": "xcdxd xiechadexinde",
-    "面包": "mb mianbao",
+    "豆沙包": "dsb doushabao",
     "年糕": "ng niangao",
     "计算器": "jsq jisuanqi",
-    "饭团": "ft fantuan",
-    "精进料理": "jjll jingjinliaoli",
     "烹饪工具": "prgj pengrengongju",
-    "旗帜": "qz qizhi",
-    "吸尘器": "xcq xichenqi",
     "香": "x xiang",
-    "最新式钓竿": "zxsdg zuixinshidiaogan",
     "钓竿": "dg diaogan",
-    "怀石料理": "hsll huaishiliaoli",
     "竹扫帚": "zsz zhusaozhou",
     "樱饼": "yb yingbing",
     "羽绒被": "yrb yurongbei",
     "针与碗": "zyw zhenyuwan",
-    "本膳料理": "bsll benshanliaoli",
     "珍宝匣": "zbx zhenbaoxia",
+    "吸尘器": "xcq xichenqi",
+    "多层便当": "dcbd duocengbiandang",
     "酱油": "jy jiangyou",
+    "本膳料理": "bsll benshanliaoli",
+    "茶": "c cha",
+    "茶泡饭": "cpf chapaofan",
+    "精进料理": "jjll jingjinliaoli",
+    "旗帜": "qz qizhi",
+    "最新式钓竿": "zxsdg zuixinshidiaogan",
+    "饭团": "ft fantuan",
+    "怀石料理": "hsll huaishiliaoli",
+    "研钵": "yb yanbo",
+    "斗笠": "dl douli",
+    "锅": "g guo",
+    "蓝色颜料": "lsyl lanseyanliao",
     "黄色颜料": "hsyl huangseyanliao",
-    "红色颜料": "hsyl hongseyanliao",
-    "蓝色颜料": "lsyl lanseyanliao"
+    "红色颜料": "hsyl hongseyanliao"
   }
 };

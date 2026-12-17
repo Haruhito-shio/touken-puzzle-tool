@@ -1200,43 +1200,65 @@ header .credit{
   -webkit-mask: var(--i-bag) center / contain no-repeat;
   mask: var(--i-bag) center / contain no-repeat;
 }
+/* 背包：卡片网格（材料图标 + 名称 + 类型 + 加减） */
 .bag-items{
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--gap-md);
-  padding: 16px 16px 12px;
+  grid-template-columns: repeat(auto-fill, minmax(254px, 1fr));
+  gap: 8px;
+  padding: 2px 0 0;
   overflow: auto;
   flex: 1;
   align-content: start;
 }
 .bag-item{
-  position: relative;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  border: 1px solid rgba(255, 255, 255, .9);
-  border-radius: var(--radius-sm);
-  background: rgba(255, 255, 255, .6);
-  padding: 8px 10px 8px 16px;
+  gap: 9px;
+  border: 1px solid rgba(203, 212, 232, .8);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, .72);
+  padding: 7px 9px;
   font-size: 13px;
-  box-shadow: 3px 4px 0 -1px rgba(185, 199, 228, .8);
-  transition: box-shadow var(--transition-norm), transform .35s var(--ease-spring);
-}
-.bag-item::before{
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 9px;
-  bottom: 9px;
-  width: 4px;
-  border-radius: 0 4px 4px 0;
-  background: var(--hy-blue);
+  box-shadow: none;
+  transition: background var(--transition-fast), border-color var(--transition-fast);
 }
 @media (hover: hover) and (pointer: fine) {
-  .bag-item:hover{ transform: translateY(-2px); box-shadow: 4px 6px 0 -1px rgba(185, 199, 228, .9), 0 12px 16px -10px rgba(46, 58, 104, .4); }
+  .bag-item:hover{ background: #fff; border-color: #dcc9d8; }
 }
-.bag-item .num{ width: 62px; }
+.bi-ico{
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(120% 120% at 30% 20%, rgba(228, 239, 252, .95), rgba(240, 244, 251, .9));
+  overflow: hidden;
+}
+.bag-item-semi .bi-ico{
+  background: radial-gradient(120% 120% at 30% 20%, rgba(251, 236, 242, .95), rgba(245, 239, 249, .9));
+}
+.bi-ico img{ width: 100%; height: 100%; object-fit: contain; }
+.bi-ico-ph{ font-size: 13px; color: var(--ink-soft); }
+.bi-main{ display: flex; flex-direction: column; gap: 1px; min-width: 0; flex: 1 1 auto; }
+.bi-name{ line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.bi-ctl{ display: flex; align-items: center; gap: 3px; flex: none; }
+.bag-item .num{ width: 38px; padding: 3px 2px; font-size: 12.5px; text-align: center; border-radius: 8px; border: 1px solid #dfe6f1; background: #fff; }
+.bi-step{
+  width: 26px;
+  height: 26px;
+  border: 1px solid #d9e0ee;
+  border-radius: 8px;
+  background: #fff;
+  color: #6d7a97;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1;
+  padding: 0;
+  cursor: pointer;
+}
+.bi-step:active{ background: #f2f6fd; }
 
 /* =========================================================
    底部导航：纸质悬浮托盘，图标是矢量剪影
@@ -1703,19 +1725,7 @@ footer::before{
 .mat-chip.semi:hover{ filter: saturate(1.1); transform: translateY(-2px); }
 .mat-chip.semi:active{ transform: translateY(2px); box-shadow: 0 1px 0 #b4849f; }
 
-/* 背包：合成物标记 */
-.bag-item-semi{ background: linear-gradient(135deg, rgba(248, 232, 236, .85), rgba(236, 230, 246, .85)); }
-.bag-item-semi::before{ background: var(--pink-d); }
-.bag-semi-tag{
-  font-size: 10px;
-  padding: 1px 8px;
-  border-radius: 999px;
-  background: var(--primary-soft);
-  color: var(--primary-text);
-  margin-left: 4px;
-  vertical-align: middle;
-  white-space: nowrap;
-}
+/* 背包：合成物卡片只保留图标与标签的淡粉，不铺满底色 */
 
 /* =========================================================
    背包徽章 avatar-btn（ふでのすけ · 果冻 Q 弹）：花环 + 吊牌
@@ -2231,7 +2241,6 @@ button.var-badge:active{ transform: translateY(2px); box-shadow: none; }
   gap: 6px;
   margin-left: auto;
 }
-.lv-t{ font-size: 11px; color: var(--ink-soft); letter-spacing: .04em; }
 .lv-row .num{
   width: 56px;
   padding: 6px 4px;
@@ -2459,9 +2468,8 @@ button.var-badge:active{ transform: translateY(2px); box-shadow: none; }
 /* =========================================================
    3a：背包搜索 / 加减按钮 / 选刀下拉的刀种筛选
    ========================================================= */
-.bag-tools{ display: flex; align-items: center; gap: 8px; padding: 12px 16px 0; }
-#view-inventory .bag-tools{ padding: 0 0 10px; }
-.bag-tools .bag-search{ flex: 1; min-width: 0; padding: 7px 12px; font-size: 13px; }
+.bag-tools{ display: flex; align-items: center; gap: 8px; padding: 0 0 8px; }
+.bag-tools .bag-search{ flex: 1; min-width: 0; padding: 7px 12px; font-size: 13px; border-radius: 999px; }
 .bag-only, .sg-chip, .tog-btn{
   flex: none;
   border: 1.6px solid #c4cce0;
@@ -2484,29 +2492,85 @@ button.var-badge:active{ transform: translateY(2px); box-shadow: none; }
   border-color: transparent;
   font-weight: 700;
 }
-#invDrawer{ grid-template-columns: 1fr; }
-#invFull{ grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
-@media (max-width: 599px){ #invFull{ grid-template-columns: 1fr; } }
-.bag-empty{ grid-column: 1 / -1; text-align: center; color: var(--ink-soft); font-size: 13px; padding: 22px 0; }
-.bag-item .bi-name{ min-width: 0; line-height: 1.4; }
-.bi-ctl{ display: flex; align-items: center; gap: 4px; flex: none; }
-.bag-item .num{ width: 52px; -moz-appearance: textfield; appearance: textfield; }
-.bag-item .num::-webkit-outer-spin-button,
-.bag-item .num::-webkit-inner-spin-button{ -webkit-appearance: none; margin: 0; }
-.bi-step{
-  width: 32px;
-  height: 32px;
-  border: 1.4px solid #c4cce0;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, .8);
-  color: var(--ink-soft);
+.bag-only.on{ background: #fff; border-color: #c9b0c6; color: #8a4f6c; }
+/* 类型页签 / 批量菜单 / 底部统计 */
+.bag-tabs{ display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: 0 0 10px; }
+.bag-tab{
+  border: 1px solid transparent;
+  background: rgba(238, 242, 250, .85);
+  color: #5f6c88;
   font-family: inherit;
-  font-size: 17px;
+  font-size: 12px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+.bag-tab .bt-n{ font-size: 11px; opacity: .62; margin-left: 2px; }
+.bag-tab.on{ background: #fff; border-color: #cbd4e6; color: #3f4a66; font-weight: 600; }
+@media (hover: hover) and (pointer: fine) { .bag-tab:hover{ color: #3f4a66; } }
+.bag-more-btn{
+  flex: none;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid #d7deec;
+  border-radius: 10px;
+  background: #fff;
+  color: #6d7a97;
+  font-family: inherit;
+  font-size: 15px;
   line-height: 1;
   cursor: pointer;
-  padding: 0;
 }
-.bi-step:active{ background: #f3e1e7; }
+.bag-more-btn.on{ background: #f4f7fd; border-color: #c6d0e4; }
+.bag-actions{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 0 0 10px;
+  padding: 8px 10px;
+  border: 1px dashed #d7deec;
+  border-radius: 12px;
+  background: rgba(250, 252, 255, .92);
+}
+.bag-actions[hidden]{ display: none; }
+.bag-act{
+  border: 1px solid #d7deec;
+  background: #fff;
+  color: #5f6c88;
+  font-family: inherit;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+@media (hover: hover) and (pointer: fine) { .bag-act:hover{ background: #f4f7fd; } }
+.bag-act-hint{ font-size: 11px; color: #98a4bc; }
+.bag-foot{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(203, 212, 232, .5);
+}
+.bag-stat{ font-size: 12px; color: #5f6c88; }
+.bag-tip{ font-size: 11px; color: #98a4bc; }
+#bagDrawer .drawer-head b{ margin-right: auto; }
+#invDrawer{ grid-template-columns: 1fr; padding: 0 16px 4px; }
+#bagDrawer .bag-tools{ padding: 0 16px 8px; }
+#bagDrawer .bag-tabs{ margin: 0 16px 10px; }
+#bagDrawer .bag-actions{ margin: 0 16px 10px; }
+#bagDrawer .drawer-foot{ padding: 8px 16px 12px; }
+.bag-empty{ grid-column: 1 / -1; text-align: center; color: var(--ink-soft); font-size: 13px; padding: 22px 0; }
+.bag-item .num{ -moz-appearance: textfield; appearance: textfield; }
+.bag-item .num::-webkit-outer-spin-button,
+.bag-item .num::-webkit-inner-spin-button{ -webkit-appearance: none; margin: 0; }
 .suggest .sg-head{
   grid-column: 1 / -1;
   position: sticky;
